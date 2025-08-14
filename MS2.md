@@ -1,6 +1,6 @@
 # Micro Sprint 2 - Design Thinking Process Parctice 
-**Curso:**: ISIS-3510 - Construcción de Aplicaciones Móviles
-**Fecha: **:14/08/2025
+**Curso:** ISIS-3510 - Construcción de Aplicaciones Móviles
+**Fecha:** 14/08/2025
 
 ## Problemas seleccionados (O1): 
    - University gastronomic offer 
