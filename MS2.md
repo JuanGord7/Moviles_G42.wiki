@@ -8,9 +8,11 @@
    2. [Sustainable transportation on a university campus] 
    3. [Clothes in Bogota (Reuse)] 
    4. [Campus interactive map application]
-## Interview Structure
+## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 1 – Interviewer: [Tatiana Vera]
+**Objective:** Understand people’s habits, knowledge, and willingness regarding donating/reusing clothes, as well as the obstacles they face.
      1. Pregunta 1:
+## Interview Structure - 
 ### Interview 1 – Interviewer: [Juliana Ahumada]
 ### Interview 1 – Interviewer: [Juan José]
 ### Interview 1 – Interviewer: [Juan Ramírez]
