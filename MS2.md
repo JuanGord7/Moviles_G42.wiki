@@ -13,24 +13,21 @@
 ### Interview 1 – Interviewer: [Tatiana Vera]
 **Objective:** Understand people’s habits, knowledge, and willingness regarding donating/reusing clothes, as well as the obstacles they face.
 
-## Interview Structure
+| Question | Purpose |
+|----------|---------|
+| Can you tell me a bit about your daily routine in Bogotá? | Build trust and understand the user’s context. |
+| Do you remember the last time you organized your closet? What happened with the clothes you didn’t want anymore? | Identify behaviors when discarding clothes. |
+| What do you usually do when you want to get rid of clothes? | Understand current disposal practices. |
+| Have you ever donated clothes to a charity or collection center? | Capture past experiences with formal donation. |
+| How do you feel when you throw clothes into the trash? | Explore emotions and internal conflict. |
+| And what motivates you when you decide to give them away or donate? | Identify positive drivers behind donation. |
+| What is the hardest part about trying to donate clothes in Bogotá? | Detect pain points and difficulties. |
+| Have you ever stopped donating because it was too complicated? | Validate obstacles to donation. |
+| Imagine there was a mobile app connecting you directly with charities. What features would be most useful? | Capture expectations for a potential solution. |
+| And if the app recognized your donations with points or badges, would you use it? | Evaluate openness to gamification or incentives. |
+| If you could change one thing about how clothes are reused in Bogotá, what would it be? | Collect insights for improvement opportunities. |
+| Is there something else you would like to add that we didn’t ask? | Allow additional reflections and insights. |
 
-The following table presents the questions actually used in the interview dialogue for the **Clothes in Bogotá (Reuse)** problem, along with their purpose.
-
-| # | Question | Purpose |
-|---|----------|---------|
-| 1 | Can you tell me a bit about your daily routine in Bogotá? | Build trust and understand the user’s context. |
-| 2 | Do you remember the last time you organized your closet? What happened with the clothes you didn’t want anymore? | Identify behaviors when discarding clothes. |
-| 3 | What do you usually do when you want to get rid of clothes? | Understand current disposal practices. |
-| 4 | Have you ever donated clothes to a charity or collection center? | Capture past experiences with formal donation. |
-| 5 | How do you feel when you throw clothes into the trash? | Explore emotions and internal conflict. |
-| 6 | And what motivates you when you decide to give them away or donate? | Identify positive drivers behind donation. |
-| 7 | What is the hardest part about trying to donate clothes in Bogotá? | Detect pain points and difficulties. |
-| 8 | Have you ever stopped donating because it was too complicated? | Validate obstacles to donation. |
-| 9 | Imagine there was a mobile app connecting you directly with charities. What features would be most useful? | Capture expectations for a potential solution. |
-| 10 | And if the app recognized your donations with points or badges, would you use it? | Evaluate openness to gamification or incentives. |
-| 11 | If you could change one thing about how clothes are reused in Bogotá, what would it be? | Collect insights for improvement opportunities. |
-| 12 | Is there something else you would like to add that we didn’t ask? | Allow additional reflections and insights. |
 
 ## Interview Structure - University gastronomic offer
 ### Interview 2 – Interviewer: [Juan Gordillo]
