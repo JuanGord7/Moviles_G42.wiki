@@ -34,9 +34,21 @@
 
 ### Interview 1 – Interviewer: [Juliana Ahumada]
 ## Interview Structure - Sustainable transportation on a university campus
-### Interview 1 – Interviewer: [Juan José]
+### Interview 1 – Interviewer: [Juan José Hurtado]
+| Question | Purpose |
+|----------|---------|
+| Is it okay with you to record this short interview? | Ask for permission to record de interview |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 ### Interview 1 – Interviewer: [Juan Ramírez]
-### Interview 1 – Interviewer: [Juan Gordillo]
 
 ## Interview summary
 //Escogemos los fragmentos clave de cada entrevista y los unimos en un solo audio de máximo 5 mín. 
