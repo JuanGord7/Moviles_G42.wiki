@@ -1,4 +1,4 @@
-# Micro Sprint 2 - Design Thinking Process Parctice 
+# Micro Sprint 2 - Design Thinking Process Practice 
 **Course:** ISIS-3510 - Mobile Application Development
 
 **Date:** 14/08/2025
