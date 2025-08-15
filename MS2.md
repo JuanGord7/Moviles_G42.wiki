@@ -14,7 +14,7 @@
 **Objective:** Understand people’s habits, knowledge, and willingness regarding donating/reusing clothes, as well as the obstacles they face.
 
 ## Interview Structure - University gastronomic offer
-### Interview 1 – Interviewer: [Juan Gordillo]
+### Interview 2 – Interviewer: [Juan Gordillo]
 
 | Question | Purpose |
 |----------|---------|
@@ -35,7 +35,7 @@
 | Is there anything else you would like to share about your experience looking for places to eat or drink near the university? | Allow spontaneous input that may reveal unexpected insights. |
 
 ## Interview Structure - Sustainable transportation on a university campus
-### Interview 1 – Interviewer: [Juan José Hurtado]
+### Interview 3 – Interviewer: [Juan José Hurtado]
 | Question | Purpose |
 |----------|---------|
 | Is it okay with you to record this short interview? | Ask for permission to record de interview |
@@ -50,7 +50,7 @@
 |  |  |
 
 ## Interview Structure - Campus interactive map application
-### Interview 1 – Interviewer: [Juliana Ahumada]
+### Interview 4 – Interviewer: [Juliana Ahumada]
 
 
 
