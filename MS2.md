@@ -32,7 +32,6 @@
 | What would motivate you to try a new place? | Identify incentives and strategies that could be integrated into the solution. |
 | Is there anything else you would like to share about your experience looking for places to eat or drink near the university? | Allow spontaneous input that may reveal unexpected insights. |
 
-### Interview 1 – Interviewer: [Juliana Ahumada]
 ## Interview Structure - Sustainable transportation on a university campus
 ### Interview 1 – Interviewer: [Juan José Hurtado]
 | Question | Purpose |
