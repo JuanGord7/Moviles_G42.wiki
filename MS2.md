@@ -49,6 +49,7 @@
 | What features would be most important for you in such an app? | Identify wished features |
 | Do you consider that notifications or real-time updates would be important when the app launches? | Measure the value of real-time information |
 | Do you think adding detailed profiles with images for the app would make the system safer? | Test ideas for trust and transparency |
+| What would be a fair price to pay for a trip? | Know about the economic range to pay for the service |
 | What would motivate you to start using more sustainable options to get from your home to the university or vice versa? | Identify incentives for adoption |
 
 ## Interview Structure - Campus interactive map application
