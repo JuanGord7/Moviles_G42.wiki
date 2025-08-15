@@ -4,13 +4,15 @@
 **Date:** 14/08/2025
 
 ## Problems selected (O1): 
-   1. [University gastronomic offer] 
-   2. [Sustainable transportation on a university campus] 
-   3. [Clothes in Bogota (Reuse)] 
+   1. [Clothes in Bogota (Reuse)] 
+   2. [University gastronomic offer] 
+   3. [Sustainable transportation on a university campus] 
    4. [Campus interactive map application]
+
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 1 – Interviewer: [Tatiana Vera]
 **Objective:** Understand people’s habits, knowledge, and willingness regarding donating/reusing clothes, as well as the obstacles they face.
+
 ## Interview Structure - University gastronomic offer
 ### Interview 1 – Interviewer: [Juan Gordillo]
 
@@ -47,7 +49,10 @@
 |  |  |
 |  |  |
 
-### Interview 1 – Interviewer: [Juan Ramírez]
+## Interview Structure - Campus interactive map application
+### Interview 1 – Interviewer: [Juliana Ahumada]
+
+
 
 ## Interview summary
 //Escogemos los fragmentos clave de cada entrevista y los unimos en un solo audio de máximo 5 mín. 
