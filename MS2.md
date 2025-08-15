@@ -62,7 +62,9 @@
 ## Full interviews
      - Interview 1: (Adjuntar el audio completo)
      - Interview 2:
-     - Interview 3:
+     - Interview 3: 
+[Interview - Sustainable transportation on a university campus.zip](https://github.com/user-attachments/files/21802825/Interview.-.Sustainable.transportation.on.a.university.campus.zip)
+
      - Interview 4: 
      - Interview 5:
 ## Identified situations 
