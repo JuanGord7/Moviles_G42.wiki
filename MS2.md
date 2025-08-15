@@ -71,6 +71,9 @@
 ## Interview Structure - Campus interactive map application
 ### Interview 4 – Interviewer: [Juliana Ahumada]
 
+## Interview Structure - Clothes in Bogota (Reuse)
+### Interview 5 – Interviewer: [Juan Ramírez]
+
 
 
 ## Interview summary
