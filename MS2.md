@@ -167,8 +167,9 @@
 | Searching for a donation center | An individual is carrying a large bag of clothes and looking for a donation center. | She seems frustrated and unsure, checking her phone repeatedly and looking around at signs. She is moving slowly, as if confused or hesitant. | She might not know exactly where to donate clothes, or she may be worried the organization won’t accept them. She wants to contribute but is uncertain about the process. | Young woman, probably in her 20s, wearing casual city clothes and carrying a large backpack. |
 
 ## Customer Journey Maps
-
+### Clothes in bogota
 <img width="1024" height="768" alt="JourneyMap1" src="https://github.com/user-attachments/assets/85be47ab-def4-4e71-93ef-8ab99332ec8b" />
+### Sustainable transport
 <img width="1024" height="768" alt="JourneyMap2" src="https://github.com/user-attachments/assets/2db533bd-9ea9-4f99-a770-d75baaf28c6e" />
 
 ## Brainstorming & Solutions
