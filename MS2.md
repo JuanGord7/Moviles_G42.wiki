@@ -100,7 +100,14 @@
 | What would be a fair price to pay for a trip? | Know about the economic range to pay for the service |
 | What would motivate you to start using more sustainable options to get from your home to the university or vice versa? | Identify incentives for adoption |
 
-### Identified Situations (What /How /Why /Who)
+### Identified Situations (What / How / Why / Who)
+
+| Situation | What | How  | Why  | Who  |
+|-----------|-----------------------|----------------------------|----------------------------|-------------------------|
+| A lot of traffic | There are lots of cars in the streets | People got desperate because they can't advance to arrive to their destiny | Because there are lots of vehicles with only one passenger (Driver) | University student who is driving her car to get home |
+| Weird passengers | There are certain persons who aren't too kind to their driver or the rest of the passengers | They talk loud or disrespect other people during the trip | Because they lack of respect and empathy to the rest of the people | A young girl who feels uncomfortable because of some other passenger's actions |
+| Difficulties for walking or biking | Most of the people don't use de bike or walk to their homes | They get tired or take too long to get to their houses | Because they live too far away from the university | A student who lives 2 hours far from the university |
+| Expensive prices | Transportation costs are too high for the time and distance covered in the trip | People complain about the high prices of the menas of transport | Because the prices are not fair regarding the distance of their home from the university | A student who lives really close to the university|
 
 ## Interview Structure - Campus interactive map application
 ### Interview 4 – Interviewer: Juliana Ahumada
