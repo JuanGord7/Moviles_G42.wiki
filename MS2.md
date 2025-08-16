@@ -130,32 +130,6 @@
 
      - Interview 4: 
      - Interview 5:
-## Identified situations 
-### Interview 1
-     **What:**
-     **How:**
-     **Why:**
-
-### Interview 2
-     **What:**
-     **How:**
-     **Why:**
-
-### Interview 3
-     **What:** There is a lot of pollution due to vehicles.
-     **How:** There are lots of cars in the street generating traffic jam.
-     **Why:** Because most of the cars just bring one passenger (Driver).
-
-### Interview 4
-     **What:**
-     **How:**
-     **Why:**
-
-### Interview 5
-     **What: **
-     **How:**
-     **Why:**
-
 
 ## Journey Maps
 
