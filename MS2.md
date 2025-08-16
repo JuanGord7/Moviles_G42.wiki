@@ -41,7 +41,7 @@
 | If you could change one thing about how clothes are reused in Bogotá, what would it be? | Collect insights for improvement opportunities. |
 | Is there something else you would like to add that we didn’t ask? | Allow additional reflections and insights. |
 
-### Identified Situations (What / How / Why)
+### Identified Situations (What /How /Why /Who)
 
 | Situation | What (What happens?) | How (How does it happen?) | Why (Why does it happen?) | Who (Who is involved?) |
 |-----------|-----------------------|----------------------------|----------------------------|-------------------------|
@@ -73,7 +73,7 @@
 | What would motivate you to try a new place? | Identify incentives and strategies that could be integrated into the solution. |
 | Is there anything else you would like to share about your experience looking for places to eat or drink near the university? | Allow spontaneous input that may reveal unexpected insights. |
 
-### Identified Situations (What / How / Why)
+### Identified Situations (What /How /Why /Who)
 
 | Situation | Who | What | How | Why |
 |-----------|-------------------------|----------------------------------|----------------------------------|----------------------------------|
@@ -101,6 +101,8 @@
 | What would be a fair price to pay for a trip? | Know about the economic range to pay for the service |
 | What would motivate you to start using more sustainable options to get from your home to the university or vice versa? | Identify incentives for adoption |
 
+### Identified Situations (What /How /Why /Who)
+
 ## Interview Structure - Campus interactive map application
 ### Interview 4 – Interviewer: [Juliana Ahumada]
 
@@ -123,6 +125,8 @@
 | How would you prefer information to be displayed? (text, images, etc.) | Identify preferred content format. |
 | Is there anything else you would like to share about your experience finding your way around campus? | Reveal unexpected insights. |
 
+### Identified Situations (What /How /Why /Who)
+
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: [Juan Ramírez]
 | Question | Purpose |
@@ -140,7 +144,7 @@
 | Would incentives or social recognition for your donations motivate you to use the app? | Find out if social recognition or rewards would motivate users to donate clothes through the app. |
 | Is there anything else you would like to share about your experience with clothing disposal or donation? | Allow spontaneous input that may reveal unexpected insights or opportunities. |
 
-### Identified Situations (What / How / Why / Who)
+### Identified Situations (What /How /Why /Who)
 
 | Situation | What | How  | Why  | Who  |
 |-----------|-----------------------|----------------------------|----------------------------|-------------------------|
@@ -148,7 +152,6 @@
 | Uncertain about donation process. | An individual is considering donating clothes but feels unsure about how to do it or where to go. | He expresses hesitation and mentions lack of information about donation points and the process. He is motivated by the desire to help and reduce textile waste, but the uncertainty affects his willingness to act. | He wants to make sure his donations reach someone who truly needs them and that the process is simple and clear. He would be more motivated if there were incentives or social recognition. | Adult male, full-time worker in Bogotá, interested in sustainable behavior but constrained by lack of information. |
 | Throwing away usable clothes. | An individual throws away clothes that are still in good condition. | She looks slightly frustrated and guilty, hesitating before placing each item in the trash. His movements are slow and careful, as if he wishes there were a better way to handle the clothes. | She feels bad because the clothes are still usable, but he doesn’t know where or how to donate them. The lack of information prevents him from helping others while reducing waste. | Young female college student, living in Bogotá, environmentally conscious, and motivated to contribute but unsure about donation options. |
 | Searching for a donation center. | An individual is carrying a large bag of clothes and looking for a donation center. | She seems frustrated and unsure, checking her phone repeatedly and looking around at signs. She is moving slowly, as if confused or hesitant. | She might not know exactly where to donate clothes, or she may be worried the organization won’t accept them. She wants to contribute but is uncertain about the process. | Young woman, probably in her 20s, wearing casual city clothes and carrying a large backpack. |
-
 
 ## Journey Maps
 
