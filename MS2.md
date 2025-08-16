@@ -9,10 +9,10 @@
    3. [Sustainable transportation on a university campus] 
    4. [Campus interactive map application]
 
-## Interview summary
-- [Summary Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/SummaryInterviews)
 ## Full interviews
 - [Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/Interviews)
+## Interview summary
+- [Summary Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/SummaryInterviews)
 
 
 ## Interview Structure - Clothes in Bogota (Reuse)
