@@ -166,10 +166,10 @@
 | Throwing away usable clothes | An individual throws away clothes that are still in good condition. | She looks slightly frustrated and guilty, hesitating before placing each item in the trash. His movements are slow and careful, as if he wishes there were a better way to handle the clothes. | She feels bad because the clothes are still usable, but he doesn’t know where or how to donate them. The lack of information prevents him from helping others while reducing waste. | Young female college student, living in Bogotá, environmentally conscious, and motivated to contribute but unsure about donation options. |
 | Searching for a donation center | An individual is carrying a large bag of clothes and looking for a donation center. | She seems frustrated and unsure, checking her phone repeatedly and looking around at signs. She is moving slowly, as if confused or hesitant. | She might not know exactly where to donate clothes, or she may be worried the organization won’t accept them. She wants to contribute but is uncertain about the process. | Young woman, probably in her 20s, wearing casual city clothes and carrying a large backpack. |
 
-## Journey Maps
+## Customer Journey Maps
 
-## Brainstorming y solucion
+## Brainstorming & Solutions
 
-## Video del prototipo 
+## Prototype
 
 [Regresar](Home)
