@@ -68,12 +68,12 @@
 
 ### Identified Situations (What / How / Why)
 
-| Situation | What | How | Why |
-|-----------|----------------------------------|----------------------------------|----------------------------------|
-| Daily lunch by convenience | Eats lunch on campus almost every day. | Chooses the place that is closest to his next class. | He has little time between classes and prioritizes convenience. |
-| Hidden gems discovered late | Finds new food places after a long time on campus. | Discovers them only by walking around or by chance. | Many places are hidden and do not promote themselves clearly. |
-| Repetitive food choices | Eats the same type of food repeatedly. | Goes to the same few places he already knows. | He doesn’t know enough options and lacks a way to compare them. |
-| Difficulty trying new places | Avoids trying new restaurants. | Skips unknown places if menus, prices, or hours are not visible. | Uncertainty makes him prefer predictable and familiar options. |
+| Situation | Who | What | How | Why |
+|-----------|-------------------------|----------------------------------|----------------------------------|----------------------------------|
+| Daily lunch by convenience | A student who spends most of the day on campus. | Eats lunch on campus almost every day. | Chooses the place that is closest to his next class. | He has little time between classes and prioritizes convenience. |
+| Hidden gems discovered late | The same student after several semesters on campus. | Finds new food places after a long time on campus. | Discovers them only by walking around or by chance. | Many places are hidden and do not promote themselves clearly. |
+| Repetitive food choices | A student who knows only a few food places. | Eats the same type of food repeatedly. | Goes to the same few places he already knows. | He doesn’t know enough options and lacks a way to compare them. |
+| Difficulty trying new places | A student who wants to explore new restaurants. | Avoids trying new restaurants. | Skips unknown places if menus, prices, or hours are not visible. | Uncertainty makes him prefer predictable and familiar options. |
 
 
 ## Interview Structure - Sustainable transportation on a university campus
