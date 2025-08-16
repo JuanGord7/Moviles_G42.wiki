@@ -10,10 +10,10 @@
    4. [Campus interactive map application]
 
 ## Summary Interviews
-- Interview 1 [Tatiana Vera]: [Summary](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BTatiana%20Vera%5D.m4a)
-- Interview 2 [Juan Gordillo]: [Summary](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BJuan%20Manuel%20Gordillo%5D.m4a)
-- Interview 3 [Juan José Hurtado]: [Summary]
-- Interview 4 [Juliana Ahumada]: [Summary](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BJuliana%20Ahumada%5D.m4a)
+- [Interview 1 [Tatiana Vera]](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BTatiana%20Vera%5D.m4a)
+- [Interview 2 [Juan Gordillo]](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BJuan%20Manuel%20Gordillo%5D.m4a)
+- [Interview 3 [Juan José Hurtado]]
+- [Interview 4 [Juliana Ahumada]](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BJuliana%20Ahumada%5D.m4a)
 - [Interview 5 [Juan Ramírez]](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BJuan%20Rami%CC%81rez%5D.mp3)
 
 
