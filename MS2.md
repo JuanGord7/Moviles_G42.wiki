@@ -100,7 +100,7 @@
 
 ### Identified Situations (What / How / Why / Who)
 
-| Situation | What | How  | Why  | Who  |
+| Situation | What (What happens?) | How (How does it happen?) | Why (Why does it happen?) | Who (Who is involved?) |
 |-----------|-----------------------|----------------------------|----------------------------|-------------------------|
 | A lot of traffic | There are lots of cars in the streets. | People got desperate because they can't advance to arrive to their destiny. | Because there are lots of vehicles with only one passenger (Driver). | University student who is driving her car to get home. |
 | Weird passengers | There are certain persons who aren't too kind to their driver or the rest of the passengers. | They talk loud or disrespect other people during the trip. | Because they lack of respect and empathy to the rest of the people. | A young girl who feels uncomfortable because of some other passenger's actions. |
