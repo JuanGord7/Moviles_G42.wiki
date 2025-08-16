@@ -62,7 +62,7 @@
 
 ### Identified Situations (What / How / Why)
 
-| Situation | What (What does the student do?) | How (How does the student do it?) | Why (Why does the student do it?) |
+| Situation | What | How | Why |
 |-----------|----------------------------------|----------------------------------|----------------------------------|
 | Daily lunch by convenience | Eats lunch on campus almost every day. | Chooses the place that is closest to his next class. | He has little time between classes and prioritizes convenience. |
 | Hidden gems discovered late | Finds new food places after a long time on campus. | Discovers them only by walking around or by chance. | Many places are hidden and do not promote themselves clearly. |
