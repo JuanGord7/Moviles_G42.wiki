@@ -73,6 +73,9 @@
 
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: [Juan Ramírez]
+| Question | Purpose |
+|----------|---------|
+
 
 
 
