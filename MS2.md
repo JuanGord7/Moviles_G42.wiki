@@ -71,6 +71,26 @@
 ## Interview Structure - Campus interactive map application
 ### Interview 4 – Interviewer: [Juliana Ahumada]
 
+| Question | Purpose |
+|----------|---------|
+| Is it okay for you to record this interview? | Ask permission to record the interview. |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: [Juan Ramírez]
 | Question | Purpose |
