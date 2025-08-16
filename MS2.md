@@ -4,7 +4,7 @@
 **Date:** 14/08/2025
 
 ## Problems selected (O1): 
-   1. Clothes in Bogota (Reuse)
+   1. [Clothes in Bogota (Reuse)](https://github.com/JuanGord7/Moviles_G42/wiki/MS2#interview-structure---clothes-in-bogota-reuse)
    2. University gastronomic offer
    3. Sustainable transportation on a university campus
    4. Campus interactive map application
