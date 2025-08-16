@@ -121,10 +121,10 @@
 
 
 ## Interview summary
-//Escogemos los fragmentos clave de cada entrevista y los unimos en un solo audio de máximo 5 mín. 
+- [Summary Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/SummaryInterviews)
 ## Full interviews
      - Interview 1: (Adjuntar el audio completo)
-- [Interview 2](https://github.com/JuanGord7/Moviles_G42/tree/main/Interviews)
+- [Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/Interviews)
      - Interview 3: 
 [Interview - Sustainable transportation on a university campus.zip](https://github.com/user-attachments/files/21802825/Interview.-.Sustainable.transportation.on.a.university.campus.zip)
 
