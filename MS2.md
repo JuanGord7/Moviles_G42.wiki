@@ -131,6 +131,13 @@
 
 ### Identified Situations (What /How /Why /Who)
 
+| Situation | What (What happens?) | How (How does it happen?) | Why (Why does it happen?) | Who (Who is involved?) |
+|-----------|-----------------------|----------------------------|----------------------------|-------------------------|
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: Juan Ramírez
 | Question | Purpose |
