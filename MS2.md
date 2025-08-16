@@ -1,8 +1,6 @@
 # Micro Sprint 2 - Design Thinking Process Practice 
 **Course:** ISIS-3510 - Mobile Application Development
 
-**Date:** 14/08/2025
-
 ## Problems selected (O1): 
    1. [Clothes in Bogota (Reuse)](https://github.com/JuanGord7/Moviles_G42/wiki/MS2#interview-structure---clothes-in-bogota-reuse)
    2. [University gastronomic offer](https://github.com/JuanGord7/Moviles_G42/wiki/MS2#interview-structure---university-gastronomic-offer)
