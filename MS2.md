@@ -175,6 +175,6 @@
 
 ## Prototype
 
-<img width="3242" height="1000" alt="PrototipoRecyclothes" src="https://github.com/user-attachments/assets/92c5be65-cc63-4a00-b258-7bd3e3691502" />
+<img width="1500" height="500" alt="PrototipoRecyclothes" src="https://github.com/user-attachments/assets/92c5be65-cc63-4a00-b258-7bd3e3691502" />
 
 [Regresar](Home)
