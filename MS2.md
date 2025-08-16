@@ -9,6 +9,12 @@
    3. [Sustainable transportation on a university campus] 
    4. [Campus interactive map application]
 
+## Interview summary
+- [Summary Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/SummaryInterviews)
+## Full interviews
+- [Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/Interviews)
+
+
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 1 – Interviewer: [Tatiana Vera]
 **Objective:** Understand people’s habits, knowledge, and willingness regarding donating/reusing clothes, as well as the obstacles they face.
@@ -128,17 +134,6 @@
 | Is there anything else you would like to share about your experience with clothing disposal or donation? | Allow spontaneous input that may reveal unexpected insights or opportunities. |
 
 
-
-## Interview summary
-- [Summary Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/SummaryInterviews)
-## Full interviews
-     - Interview 1: (Adjuntar el audio completo)
-- [Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/Interviews)
-     - Interview 3: 
-[Interview - Sustainable transportation on a university campus.zip](https://github.com/user-attachments/files/21802825/Interview.-.Sustainable.transportation.on.a.university.campus.zip)
-
-     - Interview 4: 
-     - Interview 5:
 
 ## Journey Maps
 
