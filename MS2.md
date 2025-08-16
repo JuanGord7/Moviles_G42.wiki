@@ -84,28 +84,28 @@
 ### Interview 3 – Interviewer: Juan José Hurtado
 | Question | Purpose |
 |----------|---------|
-| Is it okay with you to record this short interview? | Ask for permission to record de interview |
-| How do you usually transport to and from the university? | Understand current transportation habits |
-| Have you ever faced challenges or unconfortable situations while transporting yourself? | Identify pain points in current transportation methods |
-| Are you aware of any existing university initiatives for sustainable transportation? | Know information about current solutions |
-| Have you made a carpool trip from the university to your house or the other way around? How was your experience on it? | Ask for situations lived by users |
-| Have you been in a carpool trip from the university to your house or the other way around? How was your experience on it? | Ask for situations lived by users |
-| What do you consider it would be the biggest challenge to use sustainable transportation options (carpooling, walking or biking)? | Know the nonconformities from users |
-| If you had access to a university app that supports carpooling, or bike and scooter rent, would you consider using it? Why or why not? | Get opinions about a digital solution |
-| What features would be most important for you in such an app? | Identify wished features |
-| Do you consider that notifications or real-time updates would be important when the app launches? | Measure the value of real-time information |
-| Do you think adding detailed profiles with images for the app would make the system safer? | Test ideas for trust and transparency |
-| What would be a fair price to pay for a trip? | Know about the economic range to pay for the service |
-| What would motivate you to start using more sustainable options to get from your home to the university or vice versa? | Identify incentives for adoption |
+| Is it okay with you to record this short interview? | Ask for permission to record de interview. |
+| How do you usually transport to and from the university? | Understand current transportation habits. |
+| Have you ever faced challenges or unconfortable situations while transporting yourself? | Identify pain points in current transportation methods. |
+| Are you aware of any existing university initiatives for sustainable transportation? | Know information about current solutions. |
+| Have you made a carpool trip from the university to your house or the other way around? How was your experience on it? | Ask for situations lived by users. |
+| Have you been in a carpool trip from the university to your house or the other way around? How was your experience on it? | Ask for situations lived by users. |
+| What do you consider it would be the biggest challenge to use sustainable transportation options (carpooling, walking or biking)? | Know the nonconformities from users. |
+| If you had access to a university app that supports carpooling, or bike and scooter rent, would you consider using it? Why or why not? | Get opinions about a digital solution. |
+| What features would be most important for you in such an app? | Identify wished features. |
+| Do you consider that notifications or real-time updates would be important when the app launches? | Measure the value of real-time information. |
+| Do you think adding detailed profiles with images for the app would make the system safer? | Test ideas for trust and transparency. |
+| What would be a fair price to pay for a trip? | Know about the economic range to pay for the service. |
+| What would motivate you to start using more sustainable options to get from your home to the university or vice versa? | Identify incentives for adoption. |
 
 ### Identified Situations (What / How / Why / Who)
 
 | Situation | What | How  | Why  | Who  |
 |-----------|-----------------------|----------------------------|----------------------------|-------------------------|
-| A lot of traffic | There are lots of cars in the streets | People got desperate because they can't advance to arrive to their destiny | Because there are lots of vehicles with only one passenger (Driver) | University student who is driving her car to get home |
-| Weird passengers | There are certain persons who aren't too kind to their driver or the rest of the passengers | They talk loud or disrespect other people during the trip | Because they lack of respect and empathy to the rest of the people | A young girl who feels uncomfortable because of some other passenger's actions |
-| Difficulties for walking or biking | Most of the people don't use de bike or walk to their homes | They get tired or take too long to get to their houses | Because they live too far away from the university | A student who lives 2 hours far from the university |
-| Expensive prices | Transportation costs are too high for the time and distance covered in the trip | People complain about the high prices of the menas of transport | Because the prices are not fair regarding the distance of their home from the university | A student who lives really close to the university|
+| A lot of traffic | There are lots of cars in the streets. | People got desperate because they can't advance to arrive to their destiny. | Because there are lots of vehicles with only one passenger (Driver). | University student who is driving her car to get home. |
+| Weird passengers | There are certain persons who aren't too kind to their driver or the rest of the passengers. | They talk loud or disrespect other people during the trip. | Because they lack of respect and empathy to the rest of the people. | A young girl who feels uncomfortable because of some other passenger's actions. |
+| Difficulties for walking or biking | Most of the people don't use de bike or walk to their homes. | They get tired or take too long to get to their houses. | Because they live too far away from the university. | A student who lives 2 hours far from the university. |
+| Expensive prices | Transportation costs are too high for the time and distance covered in the trip. | People complain about the high prices of the menas of transport. | Because the prices are not fair regarding the distance of their home from the university. | A student who lives really close to the university. |
 
 ## Interview Structure - Campus interactive map application
 ### Interview 4 – Interviewer: Juliana Ahumada
