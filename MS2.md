@@ -30,15 +30,14 @@
 
 ### Identified Situations (What / How / Why)
 
-| Situation | What (What does the user do?) | How (How do they do it?) | Why (Why do they do it this way?) |
-|-----------|-------------------------------|---------------------------|-----------------------------------|
-| 1 – Stored clothes | The user keeps unused clothes in bags inside their closet. | Organizes the closet occasionally, separates items in good condition, and leaves them stored in a corner. | They don’t know where to donate them, so they postpone the decision. |
-| 2 – Clothes thrown away | The user throws clothes in the regular trash. | Puts the clothes in black bags along with household waste. | It is the easiest and fastest option, even though they feel guilty. |
-| 3 – Informal donation | The user gives clothes to relatives or friends. | Hands over clothes during family gatherings or directly to people they know. | It feels simpler and more trustworthy than searching for organizations. |
-| 4 – Attempted formal donation | The user tries to donate clothes through a charity or church. | Once carried several bags to a church collection point, after hearing about a campaign. | Opportunities are occasional and usually require long trips, so it is not sustainable. |
-| 5 – Trust concerns | The user doubts the final destination of donated clothes. | Expresses uncertainty about whether donations actually reach people in need. | Lack of transparency generates mistrust and reduces motivation. |
-| 6 – Expected digital solution | The user imagines a mobile app to facilitate donation. | Describes features like a map of donation centers, home pick-up service, and donation confirmation. | They want a solution that is organized, accessible, and transparent. |
-
+| Situation | What (What happens?) | How (How does it happen?) | Why (Why does it happen?) | Who (Who is involved?) |
+|-----------|-----------------------|----------------------------|----------------------------|-------------------------|
+| Stored clothes without destination | The user keeps unused clothes in bags inside the closet. | After organizing, they fold and store them in a plastic bag, leaving it in a corner for months, feeling undecided. | They don’t know where to take the clothes, so they postpone the decision. | Young adult, full-time worker in Bogotá, limited free time, prioritizes convenience. |
+| Clothes thrown away | The user throws clothes away with household trash. | Puts them into a black bag with general waste, rushing the task and feeling uncomfortable. | It is the fastest option; lack of nearby alternatives and limited time push them to do this. | Mid-age professional, practical mindset, manages chores quickly to save time. |
+| Informal donation to family | The user gives clothes to relatives when they no longer want them. | Casually brings clothes to family gatherings, handing them directly, smiling and relieved. | It feels easier and more trustworthy, since they know the recipient. | Adult in their 30s, values family ties, trusts close circles more than institutions. |
+| Attempted formal donation | The user tried to donate clothes once through a church campaign. | Carried heavy bags on public transportation across the city, feeling exhausted but motivated. | Opportunities were limited to specific dates and far locations. | Young professional, socially conscious, but with limited mobility and resources. |
+| Concerns about trust | The user doubts the final destination of donated clothes. | Explains with skepticism that clothes may be resold instead of donated. | Lack of transparency reduces motivation to donate. | Informed citizen, mid-20s, socially aware but critical and cautious. |
+| Expectation of a digital solution | The user imagines a mobile app to make the process easier. | Describes enthusiastically features like a donation map, home pick-up, and confirmation messages. | They want a solution that saves time, builds trust, and simplifies donation. | Tech-savvy urban resident, open to digital tools, motivated to contribute if efficient. |
 
 ## Interview Structure - University gastronomic offer
 ### Interview 2 – Interviewer: [Juan Gordillo]
