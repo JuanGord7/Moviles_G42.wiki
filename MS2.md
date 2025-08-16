@@ -24,7 +24,7 @@
 - [Summary Interview 5 [Juan Ramírez]](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BJuan%20Rami%CC%81rez%5D.mp3)
 
 ## Interview Structure - Clothes in Bogota (Reuse)
-### Interview 1 – Interviewer: [Tatiana Vera]
+### Interview 1 – Interviewer: Tatiana Vera
 
 | Question | Purpose |
 |----------|---------|
@@ -53,7 +53,7 @@
 | Expectation of a digital solution | The user imagines a mobile app to make the process easier. | Describes enthusiastically features like a donation map, home pick-up, and confirmation messages. | They want a solution that saves time, builds trust, and simplifies donation. | Tech-savvy urban resident, open to digital tools, motivated to contribute if efficient. |
 
 ## Interview Structure - University gastronomic offer
-### Interview 2 – Interviewer: [Juan Gordillo]
+### Interview 2 – Interviewer: Juan Gordillo
 
 | Question | Purpose |
 |----------|---------|
@@ -83,7 +83,7 @@
 | Difficulty trying new places | Avoids trying new restaurants. | Skips unknown places if menus, prices, or hours are not visible. | Uncertainty makes him prefer predictable and familiar options. | A student who wants to explore new restaurants. |
 
 ## Interview Structure - Sustainable transportation on a university campus
-### Interview 3 – Interviewer: [Juan José Hurtado]
+### Interview 3 – Interviewer: Juan José Hurtado
 | Question | Purpose |
 |----------|---------|
 | Is it okay with you to record this short interview? | Ask for permission to record de interview |
@@ -103,7 +103,7 @@
 ### Identified Situations (What /How /Why /Who)
 
 ## Interview Structure - Campus interactive map application
-### Interview 4 – Interviewer: [Juliana Ahumada]
+### Interview 4 – Interviewer: Juliana Ahumada
 
 | Question | Purpose |
 |----------|---------|
@@ -127,7 +127,7 @@
 ### Identified Situations (What /How /Why /Who)
 
 ## Interview Structure - Clothes in Bogota (Reuse)
-### Interview 5 – Interviewer: [Juan Ramírez]
+### Interview 5 – Interviewer: Juan Ramírez
 | Question | Purpose |
 |----------|---------|
 | Is it okay for you to record this interview? | Ask permission to record the interview. |
