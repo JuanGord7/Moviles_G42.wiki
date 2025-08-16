@@ -189,6 +189,8 @@
 
 ## Prototype
 
+- [Video](https://github.com/JuanGord7/Moviles_G42/tree/main/PrototypeVideo)
+
 <img width="1500" height="700" alt="PrototipoRecyclothes" src="https://github.com/user-attachments/assets/92c5be65-cc63-4a00-b258-7bd3e3691502" />
 
 [Regresar](Home)
