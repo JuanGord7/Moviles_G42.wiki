@@ -168,8 +168,11 @@
 
 ## Customer Journey Maps
 ### Customer Journey Map - Clothes in bogota
+
 <img width="1024" height="768" alt="JourneyMap1" src="https://github.com/user-attachments/assets/85be47ab-def4-4e71-93ef-8ab99332ec8b" />
+
 ### Customer Journey Map - Sustainable transportation on a university campus
+
 <img width="1024" height="768" alt="JourneyMap2" src="https://github.com/user-attachments/assets/2db533bd-9ea9-4f99-a770-d75baaf28c6e" />
 
 ## Brainstorming & Solutions
