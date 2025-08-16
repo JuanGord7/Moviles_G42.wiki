@@ -133,10 +133,10 @@
 
 | Situation | What (What happens?) | How (How does it happen?) | Why (Why does it happen?) | Who (Who is involved?) |
 |-----------|-----------------------|----------------------------|----------------------------|-------------------------|
-| Getting lost on campus | Students can’t easily find the correct building or room. | They check the university map, but it only shows the location, not the route. |  |  |
-| Arriving late to classes | Students sometimes arrive late to class. | They walk across campus without knowing shortcuts and lose time asking others for directions. |  |  |
-| Finding quiet study or eating spaces | Students struggle to identify calm spaces to eat or study. | They walk around randomly until they find a spot, often after wasting time. |  |  |
-| Discovering new places | Students discover areas of campus only by exploring without direction. | They walk around with no plan, slowly learning about new spaces. |  |  |
+| Getting lost on campus | Students can’t easily find the correct building or room. | They check the university map, but it only shows the location, not the route. | The map lacks step-by-step navigation, making orientation confusing. | New students, especially in their first weeks. |
+| Arriving late to classes | Students sometimes arrive late to class. | They walk across campus without knowing shortcuts and lose time asking others for directions. | There are only 10 minutes between classes, and they don’t know the fastest route. | All students with tight schedules. |
+| Finding quiet study or eating spaces | Students struggle to identify calm spaces to eat or study. | They walk around randomly until they find a spot, often after wasting time. | There is no centralized source recommending these areas. | Students who want quiet environments during breaks. |
+| Discovering new places | Students discover areas of campus only by exploring without direction. | They walk around with no plan, slowly learning about new spaces. | The campus does not provide suggestions based on context (time of day or location). | Students who want to optimize their free time and campus experience. |
 
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: Juan Ramírez
