@@ -112,9 +112,9 @@
      **Why:**
 
 ### Interview 3
-     **What:**
-     **How:**
-     **Why:**
+     **What:** There is a lot of pollution due to vehicles.
+     **How:** There are lots of cars in the street generating traffic jam.
+     **Why:** Because most of the cars just bring one passenger (Driver).
 
 ### Interview 4
      **What:**
