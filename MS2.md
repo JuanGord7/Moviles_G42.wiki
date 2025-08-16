@@ -4,10 +4,10 @@
 **Date:** 14/08/2025
 
 ## Problems selected (O1): 
-   1. [Clothes in Bogota (Reuse)] 
-   2. [University gastronomic offer] 
-   3. [Sustainable transportation on a university campus] 
-   4. [Campus interactive map application]
+   1. Clothes in Bogota (Reuse)
+   2. University gastronomic offer
+   3. Sustainable transportation on a university campus
+   4. Campus interactive map application
 
 ## Full Interviews
 - [Interview 1 [Tatiana Vera]](https://github.com/JuanGord7/Moviles_G42/blob/ef76c837531ee1740a008f095ad9922c667fdac7/Interviews/Interview%20%5BTatiana%20Vera%5D)
