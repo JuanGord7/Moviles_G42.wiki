@@ -82,6 +82,7 @@
 
 ## Interview Structure - Sustainable transportation on a university campus
 ### Interview 3 – Interviewer: Juan José Hurtado
+
 | Question | Purpose |
 |----------|---------|
 | Is it okay with you to record this short interview? | Ask for permission to record de interview. |
@@ -140,6 +141,7 @@
 
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: Juan Ramírez
+
 | Question | Purpose |
 |----------|---------|
 | Is it okay for you to record this interview? | Ask permission to record the interview. |
