@@ -29,6 +29,7 @@
 | Is there something else you would like to add that we didn’t ask? | Allow additional reflections and insights. |
 
 
+
 ## Interview Structure - University gastronomic offer
 ### Interview 2 – Interviewer: [Juan Gordillo]
 
@@ -49,6 +50,17 @@
 | Which medium would you use the most to search for this information? (mobile app, website, social media, physical board, etc.) | Determine the most viable channel for the solution. |
 | What would motivate you to try a new place? | Identify incentives and strategies that could be integrated into the solution. |
 | Is there anything else you would like to share about your experience looking for places to eat or drink near the university? | Allow spontaneous input that may reveal unexpected insights. |
+
+## Identified Situations (What / How / Why)
+
+| Situation | What (What does the user do?) | How (How do they do it?) | Why (Why do they do it this way?) |
+|-----------|-------------------------------|---------------------------|-----------------------------------|
+| 1 – Stored clothes | The user keeps unused clothes in bags inside their closet. | Organizes the closet occasionally, separates items in good condition, and leaves them stored in a corner. | They don’t know where to donate them, so they postpone the decision. |
+| 2 – Clothes thrown away | The user throws clothes in the regular trash. | Puts the clothes in black bags along with household waste. | It is the easiest and fastest option, even though they feel guilty. |
+| 3 – Informal donation | The user gives clothes to relatives or friends. | Hands over clothes during family gatherings or directly to people they know. | It feels simpler and more trustworthy than searching for organizations. |
+| 4 – Attempted formal donation | The user tries to donate clothes through a charity or church. | Once carried several bags to a church collection point, after hearing about a campaign. | Opportunities are occasional and usually require long trips, so it is not sustainable. |
+| 5 – Trust concerns | The user doubts the final destination of donated clothes. | Expresses uncertainty about whether donations actually reach people in need. | Lack of transparency generates mistrust and reduces motivation. |
+| 6 – Expected digital solution | The user imagines a mobile app to facilitate donation. | Describes features like a map of donation centers, home pick-up service, and donation confirmation. | They want a solution that is organized, accessible, and transparent. |
 
 ## Interview Structure - Sustainable transportation on a university campus
 ### Interview 3 – Interviewer: [Juan José Hurtado]
