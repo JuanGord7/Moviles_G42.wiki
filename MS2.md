@@ -75,7 +75,18 @@
 ### Interview 5 – Interviewer: [Juan Ramírez]
 | Question | Purpose |
 |----------|---------|
-
+| Is it okay for you to record this interview? | Ask permission to record the interview. |
+| Can you tell me a bit about yourself? | Understand the interviewee's context and profile. |
+| How often do you buy new clothes or accessories? | Identify the level of exposure to the fashion market. |
+| What usually happens to the clothes you no longer use? | Detect current disposal habits and practices. |
+| Have you ever donated clothes or given them away? If yes, how did you do it? | Understand current solutions or channels used for giving clothes a second life. |
+| Do you know where to donate clothes? | Identify awareness of available donation or reuse options. |
+| Have you ever had clothes that were still in good condition but ended up being thrown away? | Determine whether there is a real problem with the waste of clothes. |
+| What difficulties or barriers do you face when trying to donate clothes? | Identify specific pain points that prevent proper disposal or reuse. |
+| If there was a tool to help you donate or recycle clothes, what information would you like it to include? | Gather key requirements for a potential solution. |
+| What would motivate you to donate clothes more often? | Identify incentives and strategies to encourage participation. |
+| Would incentives or social recognition for your donations motivate you to use the app? | Find out if social recognition or rewards would motivate users to donate clothes through the app. |
+| Is there anything else you would like to share about your experience with clothing disposal or donation? | Allow spontaneous input that may reveal unexpected insights or opportunities. |
 
 
 
