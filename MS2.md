@@ -14,7 +14,7 @@
 - [Interview 2 [Juan Gordillo]](https://github.com/JuanGord7/Moviles_G42/blob/ef76c837531ee1740a008f095ad9922c667fdac7/Interviews/Interview%20%5BJuan%20Manuel%20Gordillo%5D.m4a)
 - [Interview 3 [Juan José Hurtado]](https://github.com/JuanGord7/Moviles_G42/blob/ef76c837531ee1740a008f095ad9922c667fdac7/Interviews/Interview%20%5BJuan%20Jose%20Hurtado%5D.mp4)
 - [Interview 4 [Juliana Ahumada]](https://github.com/JuanGord7/Moviles_G42/blob/ef76c837531ee1740a008f095ad9922c667fdac7/Interviews/Interview%20%5BJuliana%20Ahumada%5D)
-- [Interview 5 [Juan Ramírez]](https://github.com/JuanGord7/Moviles_G42/blob/main/Interviews/Interview%20%5BJuan%20Ram%C3%ADrez%5D)
+- [Interview 5 [Juan Ramírez]]
 
 ## Summary Interviews
 - [Summary Interview 1 [Tatiana Vera]](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Summary%20Interview%20%5BTatiana%20Vera%5D.m4a)
