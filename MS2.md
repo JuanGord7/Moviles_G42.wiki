@@ -176,6 +176,15 @@
 <img width="1024" height="768" alt="JourneyMap2" src="https://github.com/user-attachments/assets/2db533bd-9ea9-4f99-a770-d75baaf28c6e" />
 
 ## Brainstorming & Solutions
+<img width="682" height="528" alt="image" src="https://github.com/user-attachments/assets/d2ebd137-e64b-4525-a3bd-f54a580dd31c" />
+<img width="703" height="521" alt="image" src="https://github.com/user-attachments/assets/4f85e366-015d-49dd-8085-e1be088b6328" />
+<img width="694" height="523" alt="image" src="https://github.com/user-attachments/assets/fb6c0b66-6cd0-4f61-a366-59347dab9a19" />
+<img width="686" height="506" alt="image" src="https://github.com/user-attachments/assets/76b7e0bf-96d9-40fb-a697-dbf0dee40721" />
+<img width="671" height="498" alt="image" src="https://github.com/user-attachments/assets/3c019996-99e2-4c6b-9b8a-c2749a58c40b" />
+<img width="675" height="272" alt="image" src="https://github.com/user-attachments/assets/b6fa7f85-e5ca-4b25-9795-45b45fd525c1" />
+<img width="273" height="261" alt="image" src="https://github.com/user-attachments/assets/33140050-bb80-4d9c-8f64-2059086e61a3" />
+<img width="293" height="272" alt="image" src="https://github.com/user-attachments/assets/3cd58dd5-72d5-4243-a8c7-8a1f5d98db33" />
+<img width="296" height="268" alt="image" src="https://github.com/user-attachments/assets/dfad45e3-024c-4abb-a88e-678b8629e5fc" />
 
 ## Prototype
 
