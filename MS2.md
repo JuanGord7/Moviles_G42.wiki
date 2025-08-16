@@ -10,7 +10,7 @@
    4. [Campus interactive map application]
 
 ## Summary Interviews
-- Interview 5 [Juan Ramírez][Summary](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Clothes%20in%20Bogot%C3%A1%20Interview%20Summary%20Juan%20Ram%C3%ADrez.mp3)
+- Interview 5 [Juan Ramírez]: [Summary](https://github.com/JuanGord7/Moviles_G42/blob/main/SummaryInterviews/Clothes%20in%20Bogot%C3%A1%20Interview%20Summary%20Juan%20Ram%C3%ADrez.mp3)
 - [Summary Interviews](https://github.com/JuanGord7/Moviles_G42/tree/main/SummaryInterviews)
 
 ## Full Interviews
