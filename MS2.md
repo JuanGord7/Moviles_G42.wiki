@@ -78,7 +78,7 @@
 | How long have you been at this campus? | Measure the interviewee’s level of experience and familiarity with the campus. |
 | Do you remember your first weeks here? How easy or difficult was it to find your way around? | Explore personal experiences with orientation challenges as a newcomer. |
 | What kind of places did you find hardest to locate at first? (e.g., classrooms, cafeterias, study areas) | Identify the most problematic categories of locations. |
-| How do you usually find your way when you don’t know where a place is? | Understand current methods (asking people, static maps, Google Maps, etc.). |
+| How do you usually find your way when you don’t know where a place is? | Understand current methods (asking people, static maps, etc.). |
 | Have you ever been late or missed an event/class because you couldn’t find the place? | Reveal the real impact of navigation difficulties. |
 | How do you usually discover new places to eat, drink coffee, or study on campus? | Identify current discovery channels and their limitations. |
 | Do you feel you know most of the good spots on campus, or do you think there are still many you haven’t explored? | Measure awareness and curiosity for exploring. |
@@ -86,9 +86,9 @@
 | If there was an interactive campus map, what features would be most useful to you? | Gather key requirements for a potential solution. |
 | Would you like the map to suggest nearby places based on your current location and time of day? | Understand openness to personalization. |
 | How important is it for you to know the best route considering time, accessibility, or shortcuts? | Evaluate navigation priorities. |
-| Which device or platform would you most likely use to access the map? (mobile app, website, campus screens, etc.) | Determine the most viable technical channel. |
-| How would you prefer information to be displayed? (text, images, reviews, opening hours, etc.) | Identify preferred content format. |
-| Is there anything else you would like to share about your experience finding your way around campus? | Allow spontaneous input that may reveal unexpected insights. |
+| Which device or platform would you most likely use to access the map? (mobile app, website, etc.) | Determine the most viable technical channel. |
+| How would you prefer information to be displayed? (text, images, etc.) | Identify preferred content format. |
+| Is there anything else you would like to share about your experience finding your way around campus? | Reveal unexpected insights. |
 
 ## Interview Structure - Clothes in Bogota (Reuse)
 ### Interview 5 – Interviewer: [Juan Ramírez]
