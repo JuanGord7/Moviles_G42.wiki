@@ -60,6 +60,14 @@
 | What would motivate you to try a new place? | Identify incentives and strategies that could be integrated into the solution. |
 | Is there anything else you would like to share about your experience looking for places to eat or drink near the university? | Allow spontaneous input that may reveal unexpected insights. |
 
+### Identified Situations (What / How / Why)
+
+| Situation | What | How | Why |
+|-----------|------|-----|-----|
+| 1. Daily lunch by convenience | The student eats lunch on campus almost every day and chooses places based primarily on proximity to his next class. | He looks for the closest option when time is limited; if a friend recommends a place he’ll try it, but otherwise he defaults to the nearest cafeteria or stall. | Long campus days and limited time between classes make convenience and travel time the dominant decision factors. |
+| 2. Hidden gems discovered late | The student discovered a small, cheaper coffee shop only after being at the university for a long time. | The discovery happened incidentally (walking by) rather than through a centralized or actively maintained channel of information. | Many establishments have low visibility (hidden locations, poor signage, no online presence), so people rely on chance or personal recommendations to find them. |
+| 3. Repetitive choices and perceived low variety | The student feels the options he knows are repetitive and ends up eating the same kinds of food frequently. | Because he only knows a few places and lacks easy ways to filter or compare options, he repeats the same choices out of habit. | Lack of awareness of the full offer plus absence of structured discovery causes perceived low diversity and reduces experimentation. |
+| 4. Information barriers block trial | The student struggles to try new places because menus, prices, and opening hours are not centrally available. | He avoids unknown places because he cannot easily check prices/menus in advance or confirm whether the place is open. | Uncertainty about cost, menu fit, and availability raises friction for trying new vendors—students prefer predictable choices. |
 
 ## Interview Structure - Sustainable transportation on a university campus
 ### Interview 3 – Interviewer: [Juan José Hurtado]
