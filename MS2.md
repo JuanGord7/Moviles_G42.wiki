@@ -146,7 +146,7 @@
 
 ### Identified Situations (What /How /Why /Who)
 
-| Situation | What | How  | Why  | Who  |
+| Situation | What (What happens?) | How (How does it happen?) | Why (Why does it happen?) | Who (Who is involved?) |
 |-----------|-----------------------|----------------------------|----------------------------|-------------------------|
 | Sorting and delegating clothes. | An individual is sorting through clothes he no longer uses, deciding which to keep, which to give to family, and which to throw away. | He seems thoughtful and careful, handling each piece individually. He explains that most of the clothes are given by his mother to relatives, but some of them end up being thrown away. | He wants to ensure the clothes are used by someone who needs them and to avoid unnecessary waste. Since he doesn’t personally donate to organizations, he relies on his mother to handle the distribution. | Adult male, full-time worker, lives in Bogotá, has limited knowledge of formal donation points. |
 | Uncertain about donation process. | An individual is considering donating clothes but feels unsure about how to do it or where to go. | He expresses hesitation and mentions lack of information about donation points and the process. He is motivated by the desire to help and reduce textile waste, but the uncertainty affects his willingness to act. | He wants to make sure his donations reach someone who truly needs them and that the process is simple and clear. He would be more motivated if there were incentives or social recognition. | Adult male, full-time worker in Bogotá, interested in sustainable behavior but constrained by lack of information. |
