@@ -21,6 +21,7 @@ These categories were:
 
 **Process**
 
+![WhatsApp Image 2025-08-22 at 23 19 34](https://github.com/user-attachments/assets/6b4ea27d-66e1-49ac-b573-2bd27b32eff9)
 ![WhatsApp Image 2025-08-22 at 21 24 14](https://github.com/user-attachments/assets/279a0b5f-5f75-444f-9d11-ac967dc8acee)
 
 **Final result**
@@ -39,6 +40,10 @@ To select the idea for the semester, we applied the Four Categories technique (T
 Once we had all the ideas distributed, we converged by analyzing feasibility, user impact, and alignment with the main problem. Through discussion and comparison, we decided to prioritize the solutions from The Rational Choice and The Most Likely to Delight, as these provided both practicality and user engagement.
 
 This process ensured that our final idea was not chosen randomly, but rather through a structured method that combined divergent thinking (expanding into different categories) and convergent thinking (selecting the most valuable options).
+
+**Final result**
+
+![Brainstorm-3](https://github.com/user-attachments/assets/e27decc5-b1b3-4102-9456-bed7c0b737ed)
 
 ## Empathy map
 - [Empathy map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2001.png)
