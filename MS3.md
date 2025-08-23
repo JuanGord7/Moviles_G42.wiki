@@ -49,6 +49,6 @@ This process ensured that our final idea was not chosen randomly, but rather thr
 
 ## Personas
 - [Persona 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Personas/Persona%2001.jpeg)
-- [Persona 2]()
+- [Persona 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Personas/Persona%2002.jpeg)
 
 ## Solution description
