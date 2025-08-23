@@ -2,17 +2,17 @@
 
 **Course:** ISIS-3510 - Mobile Application Development
 
-## Brainstorming: 
+## Brainstorming
 
 
 
-## Decision process:
+## Decision process
 
 
-## Empathy maps:
+## Empathy maps
 
 
-## Personas: 
+## Personas
 
 
 ## Solution description
