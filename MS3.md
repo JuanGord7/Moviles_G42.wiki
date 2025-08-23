@@ -23,7 +23,11 @@ These categories were:
 
 
 ## Empathy map
-
+- [Empathy map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2001.png)
+- [Empathy map 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2002.jpg)
+- [Empathy map 3](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2003.jpeg)
+- [Empathy map 4](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2004.png)
+- [Empathy map 5]()
 
 ## Personas
 
