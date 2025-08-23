@@ -52,3 +52,16 @@ This process ensured that our final idea was not chosen randomly, but rather thr
 - [Persona 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Personas/Persona%2002.jpeg)
 
 ## Solution description
+
+The proposed solution is a mobile application that addresses the problem of unused clothing being thrown away and the difficulties charities face in reaching donors. The app connects donors, charities, and potential brand allies in one simple, transparent and engaging platform. The main elements of the app are:
+
+* **Easy and personalized donations:** Users can filter charities by cause (children, homeless, refugees) and use a quick donate button to upload a photo and description of the clothes.
+* **Smarter connections:** The app gives location-based suggestions of nearby charities that need those specific items and shows them on an interactive map of donation locations, making the process practical and efficient.
+* **Visibility of impact:** A dashboard and visual counter highlight the collective results (e.g., “500 shirts donated this week = 500 warmer nights”), while each donor has a personal “My Charity” dashboard to track their contributions and their direct impact.
+* **Charity engagement:** An explore page allows users to discover charities, view their missions, photos, and needs. Charities can also post campaigns and updates, triggering notifications for users who follow them.
+* **Emotional connection:** Stories walls with testimonials from charities or recipients, and seasonal campaigns (e.g., “Rainy month: Keep 1,000 kids warm this December”) inspire users to participate more actively.
+* **Beyond donations:** Users can volunteer directly, offering time and support in addition to clothes.
+* **Growth and partnerships:** The About Us section helps attract brand allies and partners to strengthen the initiative.
+* **Personalization and continuity:** Users can save their favorite charities to follow updates and stay engaged long-term.
+
+In general, the solution solves the problem by combining practical tools (filters, map, dashboards, notifications) with emotional engagement (stories, seasonal campaigns, testimonials). It makes donating clothes simple and transparent, motivates users by showing real impact, and gives charities greater visibility to reach more donors. At the same time, it opens opportunities for volunteering and partnerships, ensuring a sustainable and scalable system to reduce clothing waste and support vulnerable communities.
