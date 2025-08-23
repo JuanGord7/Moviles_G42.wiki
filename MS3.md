@@ -30,6 +30,7 @@ These categories were:
 - [Empathy map 5]()
 
 ## Personas
-
+- [Persona 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Personas/Persona%2001.jpeg)
+- [Persona 2]()
 
 ## Solution description
