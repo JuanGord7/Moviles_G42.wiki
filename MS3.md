@@ -9,7 +9,9 @@
 ## Decision process
 
 
-## Empathy maps
+## Empathy map
+[Empathy map Template_2025-08-23_01-55-41.pdf](https://github.com/user-attachments/files/21946836/Empathy.map.Template_2025-08-23_01-55-41.pdf)
+s
 
 
 ## Personas
