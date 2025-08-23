@@ -19,6 +19,14 @@ These categories were:
 * Chat with charities
 * Clothing exchange
 
+**Process**
+![WhatsApp Image 2025-08-22 at 23 10 07](https://github.com/user-attachments/assets/2cb6923b-b0ca-47e4-a492-a334563d9743)
+![WhatsApp Image 2025-08-22 at 21 24 14](https://github.com/user-attachments/assets/279a0b5f-5f75-444f-9d11-ac967dc8acee)
+
+**Final result**
+
+![Brainstorm-2](https://github.com/user-attachments/assets/dcb8a275-eecc-42de-b6fd-ee5e111124b6)
+
 ## Decision process
 
 To select the idea for the semester, we applied the Four Categories technique (The Rational Choice, The Most Likely to Delight, The Darling, and The Long Shot). This allowed us to organize our brainstorming ideas into different perspectives before making a final decision.
