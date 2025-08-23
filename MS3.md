@@ -21,6 +21,16 @@ These categories were:
 
 ## Decision process
 
+To select the idea for the semester, we applied the Four Categories technique (The Rational Choice, The Most Likely to Delight, The Darling, and The Long Shot). This allowed us to organize our brainstorming ideas into different perspectives before making a final decision.
+
+* **The Rational Choice:** We placed here the most practical and feasible ideas, those that could be implemented easily and respond directly to the user’s needs (e.g., interactive map with donation locations, quick donate button).
+* **The Most Likely to Delight:** In this category, we included ideas that could create excitement or emotional engagement with users (e.g., testimonials from charities, visual counters of donations, gamification like challenges or streaks).
+* **The Darling:** Here we wrote down ideas that we liked as a team, even if they were more subjective or personal, because they felt inspiring (e.g., charity of the month highlights, seasonal campaigns, option to volunteer directly).
+* **The Long Shot:** Finally, this section gathered the riskier or less feasible ideas, but that could still bring value if explored in the future (e.g., rewards from partner brands, exchange of clothes between users).
+
+Once we had all the ideas distributed, we converged by analyzing feasibility, user impact, and alignment with the main problem. Through discussion and comparison, we decided to prioritize the solutions from The Rational Choice and The Most Likely to Delight, as these provided both practicality and user engagement.
+
+This process ensured that our final idea was not chosen randomly, but rather through a structured method that combined divergent thinking (expanding into different categories) and convergent thinking (selecting the most valuable options).
 
 ## Empathy map
 - [Empathy map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2001.png)
