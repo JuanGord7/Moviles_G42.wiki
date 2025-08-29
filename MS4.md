@@ -7,7 +7,7 @@ A mobile application that simplifies and motivates clothing donations through fi
 ## Analytics Persona
 - [Analytics Persona](https://github.com/JuanGord7/Moviles_G42/tree/main/Personas/analyticsPersona)
 
-## Problems-Alternative-Solutions
+## Problems - Alternative - Solutions
 
 Problem (User) | Alternative (What they do today) | Solution (Our app)
 -- | -- | --
