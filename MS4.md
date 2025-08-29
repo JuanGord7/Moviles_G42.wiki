@@ -9,7 +9,6 @@ A mobile application that simplifies and motivates clothing donations through fi
 
 ## Problems-Alternative-Solutions
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-343393c4-7fff-dadc-e30e-b32bc787d912"><div dir="ltr" style="margin-left:0pt;" align="left">
 Problem (User) | Alternative (What they do today) | Solution (Our app)
 -- | -- | --
 Doesn’t know where to donate clothes. | Searches on Google or asks acquaintances. | Interactive map with donation points.
@@ -26,5 +25,3 @@ Wants to know the organization better. | Searches its website. | Profile with mi
 Lives in a neighborhood with few visible foundations. | Donates clothes to neighbors or local churches. | Suggestions based on geolocation.
 Wants to donate but has no transportation. | Waits for street collection campaigns. | Information on mobile collection points.
 Companies want to help but there isn’t a unified platform for large and small charities. | Donate sporadically without continuity and only to large charities. | “About Us” section to attract brand allies with social impact and implement coupons to motivate users to donate.
-
-</div></b>
