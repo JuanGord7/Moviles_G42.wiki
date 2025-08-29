@@ -25,3 +25,15 @@ Wants to know the organization better. | Searches its website. | Profile with mi
 Lives in a neighborhood with few visible foundations. | Donates clothes to neighbors or local churches. | Suggestions based on geolocation.
 Wants to donate but has no transportation. | Waits for street collection campaigns. | Information on mobile collection points.
 Companies want to help but there isn’t a unified platform for large and small charities. | Donate sporadically without continuity and only to large charities. | “About Us” section to attract brand allies with social impact and implement coupons to motivate users to donate.
+
+## Context Canvas
+
+
+
+## Bussiness Questions
+
+
+
+## VD Map
+
+
