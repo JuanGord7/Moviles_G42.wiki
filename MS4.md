@@ -5,7 +5,7 @@ Every year, large amounts of clothing in good condition are discarded instead of
 A mobile application that simplifies and motivates clothing donations through filters by cause, an interactive map of donation points, quick donation tools, impact dashboards, and charity profiles. The app builds trust and engagement with stories, seasonal campaigns, and personal dashboards, while also offering volunteering options and opportunities for partnerships with brands.
 
 ## Analytics Persona
-- [![Analytics Person](./AnalyticsPerson/arquitectura.png)](./AnalyticsPerson)
+- [Analytics Person](https://github.com/JuanGord7/Moviles_G42/tree/main/AnalyticsPerson)
 
 
 ## Problems - Alternative - Solutions
