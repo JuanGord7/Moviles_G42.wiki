@@ -46,6 +46,7 @@ Type 4 | How do you think anonymous data from the app (like most donated items o
 Type 5 | How important is it for you that the app works well on low-cost smartphones while also offering advanced features like AI auto-tagging of clothes? | This is multi-type because it covers telemetry (performance on devices), user experience (ease of use), and features (AI auto-tagging) at once.
 
 
+
 ## VD Map
 
 
