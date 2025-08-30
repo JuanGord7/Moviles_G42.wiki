@@ -38,7 +38,7 @@ Type 2 | What impact do stories/testimonials have on donor motivation? | This be
 Type 2 | How useful do users find the app's notifications? | This is user experience since it evaluates the relevance and helpfulness of reminders in daily interaction.
 Type 2 | How easy is it for users to use the search filters? | This is UX-focused because it investigates usability and navigation issues in a core function.
 Type 2 | Which parts of the donation process are most difficult for users? | This belongs to user experience because it detects pain points that frustrate or slow down the user journey.
-Type 2 | Which parts of the donation flow are most distressing to users? | This is user experience as it identifies emotionally negative moments that reduce comfort or trust.
+Type 2 | Which parts of the donation flow are most distressing to users? | This is user experience as it identifies emotionally negative moments that reduce comfort or trust. |
 Type 3 | How would it help you if the app suggested nearby charities or donation points based on your location? | This is features analysis because it validates the usefulness of a potential new feature (geolocation suggestions).
 Type 3 | What would a rating or verification system for charities or donors mean to you, and how would it affect your trust in the app? | This is feature analysis because it evaluates demand for a feature that could be added to build trust.
 Type 3 | How would your experience change if there were a “quick donate” button that let you donate just by taking a picture and confirming? | This is feature analysis since it tests the potential value of implementing a simplified donation flow.
