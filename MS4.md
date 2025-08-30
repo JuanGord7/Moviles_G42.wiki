@@ -34,7 +34,7 @@ Companies want to help but there isn’t a unified platform for large and small 
 
 Type | Question | Justification
 -- | -- | --
-Type 1 | How quickly does the interactive donation point map load? | This is a telemetry question because it measures the app’s technical performance, stability, and responsiveness.
+Type 1 - App's telemetry | How quickly does the interactive donation point map load? | This is a telemetry question because it measures the app’s technical performance, stability, and responsiveness.
 Type 2 – Direct user experience improvement | How many days has it been since the user’s last donation? | This is UX-focused, as the answer can be used to send a reminder directly to the user to re-engage with donations.
 Type 2 – Direct user experience improvement | Which donation points are closest to the user’s current location? | Directly improves user experience by guiding them to accessible donation spots, based on contextual (external/internal) data.
 Type 2 – Direct user experience improvement | What is the impact score of the user’s donations (e.g., number of families supported)? | Provides direct, personalized feedback to users to boost motivation and engagement.
