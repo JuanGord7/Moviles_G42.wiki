@@ -28,7 +28,7 @@ Wants to donate but has no transportation. | Waits for street collection campaig
 Companies want to help but there isn’t a unified platform for large and small charities. | Donate sporadically without continuity and only to large charities. | “About Us” section to attract brand allies with social impact and implement coupons to motivate users to donate.
 
 ## Context Canvas
-
+- [Context Canvas](https://github.com/JuanGord7/Moviles_G42/tree/main/ContextCanvas)
 
 
 ## Bussiness Questions
