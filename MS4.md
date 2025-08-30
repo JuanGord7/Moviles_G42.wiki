@@ -32,7 +32,22 @@ Companies want to help but there isn’t a unified platform for large and small 
 
 ## Bussiness Questions
 
-| hola | hola |
+Problem (User) | Alternative (What they do today) | Solution (Our app)
+-- | -- | --
+Doesn’t know where to donate clothes. | Searches on Google or asks acquaintances. | Interactive map with donation points.
+Wants to donate quickly but the process is tedious. | Stores clothes in bags and forgets about them. | Quick donate button with photo and description.
+Doesn’t trust that clothes reach those in need. | Donates only during annual charity campaigns. | Confirmation photo sent to donor upon delivery.
+Doesn’t know which garments charities need. | Donates randomly. | Suggestions based on causes and location.
+Loses motivation because they don’t see results. | Stops donating. | Visual counter of collective impact.
+Wants to support specific causes. | Donates in campaigns seen on social media. | Filters by cause (children, refugees, homeless).
+Doesn’t know when campaigns are happening. | Finds out late through Facebook. | Campaign notifications in the app.
+Would like to support the same organization consistently. | Follows the NGO on Instagram. | Save favorite charities in the app.
+Doesn’t keep track of how much they’ve donated. | Keeps a manual record. | Personal dashboard “My Charity.”
+Also wants to volunteer. | Asks local foundations. | Volunteering option in the app.
+Wants to know the organization better. | Searches its website. | Profile with mission, photos, and list of needs.
+Lives in a neighborhood with few visible foundations. | Donates clothes to neighbors or local churches. | Suggestions based on geolocation.
+Wants to donate but has no transportation. | Waits for street collection campaigns. | Information on mobile collection points.
+Companies want to help but there isn’t a unified platform for large and small charities. | Donate sporadically without continuity and only to large charities. | “About Us” section to attract brand allies with social impact and implement coupons to motivate users to donate.
 
 
 ## VD Map
