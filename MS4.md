@@ -32,25 +32,25 @@ Companies want to help but there isn’t a unified platform for large and small 
 
 ## Bussiness Questions
 
-Type 1:
+###Type 1:
 How quickly does the interactive donation point map load?
 
-Type 2: 
+###Type 2: 
 What impact do stories/testimonials have on donor motivation?
 How useful do users find the app's notifications?
 How easy is it for users to use the search filters?
 Which parts of the donation process are most difficult for users?
 Which parts of the donation flow are most distressing to users?
 
-Type 3:
+###Type 3:
 How would it help you if the app suggested nearby charities or donation points based on your location?
 What would a rating or verification system for charities or donors mean to you, and how would it affect your trust in the app?
 How would your experience change if there were a “quick donate” button that let you donate just by taking a picture and confirming?
 
-Type 4:
+###Type 4:
 How do you think anonymous data from the app (like most donated items or peak donation times) could be used to improve donation campaigns or benefit the community?
 
-Type 5:
+###Type 5:
 How important is it for you that the app works well on low-cost smartphones while also offering advanced features like AI auto-tagging of clothes?
 
 ## VD Map
