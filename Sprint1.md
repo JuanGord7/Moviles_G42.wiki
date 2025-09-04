@@ -17,6 +17,7 @@ A mobile application that simplifies and motivates clothing donations through fi
 * [PAS Juan Jose Hurtado](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20/PAS%20Juan%20Jose%20Hurtado)
 
 ## 3. Context Canvas
+* [Context Canvas](https://github.com/JuanGord7/Moviles_G42/blob/main/ContextCanvas/README.md)
 
 ## 4. Personas
 
