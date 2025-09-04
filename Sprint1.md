@@ -1,7 +1,7 @@
 # Sprint 1– Solution context and design
 
 
-## Problem, Solution and Value Proposition
+## 1. Problem, Solution and Value Proposition
 - ### **Problem**: 
 Every year, large amounts of clothing in good condition are discarded instead of being reused. At the same time, many charities struggle to reach potential donors and communicate their real needs, making it difficult to connect surplus clothing with vulnerable communities.
 - ### **Proposed Solution** : 
