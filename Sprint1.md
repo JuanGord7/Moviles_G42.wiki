@@ -10,7 +10,7 @@ A mobile application that simplifies and motivates clothing donations through fi
 - ### **value proposal** 
 
 ## 2. PAS (Problem – Alternative – Solution)
-
+* [PAS 1-2](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20Tatiana%20Vera)
 ## 3. Context Canvas
 
 ## 4. Personas
