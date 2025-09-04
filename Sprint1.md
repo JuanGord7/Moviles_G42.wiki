@@ -24,10 +24,10 @@ A mobile application that simplifies and motivates clothing donations through fi
 * [Analytics personas](https://github.com/JuanGord7/Moviles_G42/blob/main/XY%20Personas/Analytics%20personas)
 
 ## 5. Empathy maps
-* [Empathy Map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2001.png)
-* [Empathy Map 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2002.jpg)
-* [Empathy Map 3](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2003.jpeg)
-* [Empathy Map 4](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2004.png)
+* [Empathy Map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2002.jpg)
+* [Empathy Map 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2005.jpeg)
+* [Empathy Map 3](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2004.png)
+* [Empathy Map 4]()
 
 
 ## 6. Business Questions
