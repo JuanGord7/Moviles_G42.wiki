@@ -20,8 +20,9 @@ A mobile application that simplifies and motivates clothing donations through fi
 * [Context Canvas](https://github.com/JuanGord7/Moviles_G42/blob/main/ContextCanvas/README.md)
 
 ## 4. Personas
-* [Prospective personas](https://github.com/JuanGord7/Moviles_G42/blob/main/XY%20Personas/Prospective%20personas)
-* [Analytics personas](https://github.com/JuanGord7/Moviles_G42/blob/main/XY%20Personas/Analytics%20personas)
+* [Prospective persona 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Personas/Persona%2001.jpeg)
+* [Prospective persona 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Personas/Persona%2002.jpeg)
+* [Analytics persona](https://github.com/JuanGord7/Moviles_G42/tree/main/AnalyticsPerson)
 
 ## 5. Empathy maps
 * [Empathy Map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2002.jpg)
