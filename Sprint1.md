@@ -1,5 +1,4 @@
 # Sprint 1– Solution context and design
-<p align="justify">
 
 
 ## Problem, Solution and Value Proposition
@@ -7,4 +6,10 @@
 - Proposed Solution: A mobile application that simplifies and motivates clothing donations through filters by cause, an interactive map of donation points, quick donation tools, impact dashboards, and charity profiles. The app builds trust and engagement with stories, seasonal campaigns, and personal dashboards, while also offering volunteering options and opportunities for partnerships with brands.
 - Revenue model: 
 - value proposal:
+
+<p align="justify">
+This is an example of a justified paragraph.  
+All the lines will be aligned to both the left and right margins,  
+making the text look like in a Word document.  
+</p>
 
