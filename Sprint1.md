@@ -9,6 +9,23 @@ A mobile application that simplifies and motivates clothing donations through fi
 - ### **Revenue model** 
 - ### **value proposal** 
 
-## PAS (Problem – Alternative – Solution)
+## 2. PAS (Problem – Alternative – Solution)
 
-## Context Canvas
+## 3. Context Canvas
+
+## 4. Personas
+
+## 5. Empathy maps
+
+## 6. Business Questions
+
+## 7. VD Map
+
+## 8. FS functional scenarios
+
+## 9. QS Quality Scenarios 
+
+## 10. Ethics
+
+## 11. Collaboration
+
