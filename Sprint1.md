@@ -10,11 +10,11 @@ A mobile application that simplifies and motivates clothing donations through fi
 - ### **value proposal** 
 
 ## 2. PAS (Problem – Alternative – Solution)
-* [PAS Tatiana Vera](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20Tatiana%20Vera)
-* [PAS Juliana Ahumada](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20Juliana%20Ahumada)
-* [PAS Juan Gordillo](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20Juan%20Gordillo)
-* [PAS Juan Ramirez](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20Juan%20Ramirez)
-* [PAS Juan Jose Hurtado](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20Juan%20Jose%20Hurtado)
+* [PAS Tatiana Vera](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20/PAS%20Tatiana%20Vera)
+* [PAS Juliana Ahumada](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20/PAS%20Juliana%20Ahumada)
+* [PAS Juan Gordillo](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20/PAS%20Juan%20Gordillo)
+* [PAS Juan Ramirez](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20/PAS%20Juan%20Ramirez)
+* [PAS Juan Jose Hurtado](https://github.com/JuanGord7/Moviles_G42/blob/main/PAS%20/PAS%20Juan%20Jose%20Hurtado)
 
 ## 3. Context Canvas
 
