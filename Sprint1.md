@@ -34,6 +34,7 @@ A mobile application that simplifies and motivates clothing donations through fi
 ## 6. Business Questions
 
 ## 7. VD Map
+* [VD Map](https://github.com/JuanGord7/Moviles_G42/tree/main/VDMap)
 
 ## 8. FS functional scenarios
 
