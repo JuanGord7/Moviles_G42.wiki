@@ -2,9 +2,9 @@
 
 
 ## Problem, Solution and Value Proposition
-<p aling="justify"> - **Problem**: Every year, large amounts of clothing in good condition are discarded instead of being reused. At the same time, many charities struggle to reach potential donors and communicate their real needs, making it difficult to connect surplus clothing with vulnerable communities.</p>
-<p aling="justify">- **Proposed Solution**: A mobile application that simplifies and motivates clothing donations through filters by cause, an interactive map of donation points, quick donation tools, impact dashboards, and charity profiles. The app builds trust and engagement with stories, seasonal campaigns, and personal dashboards, while also offering volunteering options and opportunities for partnerships with brands.</p>
-<p aling="justify">- **Revenue model**: </p>
-<p aling="justify">- **value proposal**:</p>
+<p aling="justify"> - **Problem** : Every year, large amounts of clothing in good condition are discarded instead of being reused. At the same time, many charities struggle to reach potential donors and communicate their real needs, making it difficult to connect surplus clothing with vulnerable communities.</p>
+<p aling="justify">- **Proposed Solution** : A mobile application that simplifies and motivates clothing donations through filters by cause, an interactive map of donation points, quick donation tools, impact dashboards, and charity profiles. The app builds trust and engagement with stories, seasonal campaigns, and personal dashboards, while also offering volunteering options and opportunities for partnerships with brands.</p>
+<p aling="justify">- **Revenue model** : </p>
+<p aling="justify">- **value proposal** :</p>
 
 
