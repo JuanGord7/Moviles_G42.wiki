@@ -33,6 +33,19 @@ A mobile application that simplifies and motivates clothing donations through fi
 
 ## 6. Business Questions
 
+Type | Question | Justification
+-- | -- | --
+Type 1 - App's telemetry | How quickly does the interactive donation point map load? | This is a telemetry question because it measures the app’s technical performance, stability, and responsiveness.
+Type 2 – Direct user experience improvement | How many days has it been since the user’s last donation? | This is UX-focused, as the answer can be used to send a reminder directly to the user to re-engage with donations.
+Type 2 – Direct user experience improvement | Which donation points are closest to the user’s current location? | Directly improves user experience by guiding them to accessible donation spots, based on contextual (external/internal) data.
+Type 2 – Direct user experience improvement | What is the impact score of the user’s donations (e.g., number of families supported)? | Provides direct, personalized feedback to users to boost motivation and engagement.
+Type 2 – Direct user experience improvement | Which current seasonal campaigns that match the user’s preferred cause (e.g., winter coats for shelters)? | Enhances the user experience by offering timely and personalized campaign suggestions.
+Type 3 – Features analysis | Which functionalities (filters, stories, impact dashboards, volunteering options) are used the least per week? | Helps decide whether to improve, remove, or redesign underused features.
+Type 3 – Features analysis | Do users engage more with charity profiles or with seasonal campaigns? | Supports strategic decisions on which feature drives more value for users and should be prioritized.
+Type 3 – Features analysis | Are users engaging more with donation filters by cause or with charity profiles? | This is features analysis because it helps identify which core functionality brings more value to users. Depending on the result, the app team can decide whether to enhance filters, improve charity profiles, or reconsider the design of one of them.
+Type 4 – Benefits from data | Which neighborhoods show the highest clothing donation activity and what types of items are most commonly donated? | The business can monetize or share these insights with partner charities, municipalities, or clothing brands (profit/partnership opportunity).
+Type 5 – Mixed type | At which points in the donation flow do users spend the most time? | Mixed type because it involves telemetry (time spent in the flow), UX (identifying user friction or engagement), and business benefit (ad placement for sponsors).
+
 ## 7. VD Map
 * [VD Map](https://github.com/JuanGord7/Moviles_G42/tree/main/VDMap)
 
