@@ -76,6 +76,21 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 
 ## 9. QS Quality Scenarios 
 
+### QS1 – Fast Login
+- **Quality Attributes:** Performance, Usability  
+- **App Status and Context:** User is opening the app on a smartphone with stable internet.  
+- **Changes in the Context:** User enters email and password.  
+- **System Reaction:** The system validates credentials and logs the user in within 3 seconds.  
+
+---
+
+### QS2 – Donation Confirmation Notification
+- **Quality Attributes:** Reliability, Availability  
+- **App Status and Context:** Donor has scheduled a drop-off at a partner store.  
+- **Changes in the Context:** The server generates confirmation of the donation appointment.  
+- **System Reaction:** The app immediately sends a push notification and email confirmation, ensuring 99% delivery success rate.  
+
+
 ## 10. Ethics
 
 ## 11. Collaboration
