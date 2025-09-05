@@ -63,6 +63,17 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 
 ## 8. FS functional scenarios
 
+### FS1 – User registration
+- **User Action:** The user opens the app and registers with their email and password.  
+- **System Response:** The system validates the input, creates a new account, and displays a welcome message.  
+- **Execution Context:** User is connected to the internet, using a smartphone with the app installed.  
+
+### FS2 – Schedule a clothing donation
+- **User Action:** The donor selects "Schedule Donation," chooses date, time, and type of clothes to donate.  
+- **System Response:** The system saves the appointment and sends a confirmation notification.  
+- **Execution Context:** Donor is logged in, app connected to the internet, donation slots available.  
+
+
 ## 9. QS Quality Scenarios 
 
 ## 10. Ethics
