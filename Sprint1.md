@@ -82,8 +82,6 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **Changes in the Context:** User enters email and password.  
 - **System Reaction:** The system validates credentials and logs the user in within 3 seconds.  
 
----
-
 ### QS2 – Donation Confirmation Notification
 - **Quality Attributes:** Reliability, Availability  
 - **App Status and Context:** Donor has scheduled a drop-off at a partner store.  
