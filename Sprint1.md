@@ -1,4 +1,4 @@
-# Sprint 1– Solution context and design
+# Sprint 1 – Solution context and design
 
 
 ## 1. Problem, Solution and Value Proposition
