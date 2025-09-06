@@ -78,6 +78,10 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **System Response:** The app shows nearby donation points with filters (by cause, opening hours, accessibility).
 - **Execution Context:** Donor is logged in, GPS is enabled and internet connection available.
 
+### FS4 – Get Seasonal Campaign Notifications
+- **User Action:** The user enables campaign alerts in settings. 
+- **System Response:** When a campaign starts, the app sends a push notification tailored to the user’s interests.
+- **Execution Context:** User has opted in for notifications, campaigns active in their area.
 
 ## 9. QS Quality Scenarios 
 
