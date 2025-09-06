@@ -169,5 +169,3 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 
 ## 10. Ethics
 
-## 11. Collaboration
-
