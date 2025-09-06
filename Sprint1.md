@@ -121,6 +121,18 @@ Type 5 – Mixed type | How many users who receive campaign notifications actual
 - **System Response:** The system confirms the sign-up, adds the event to the user’s calendar, and notifies the charity.
 - **Execution Context:** User is logged in, app connected to the internet, charity has posted volunteer opportunities.
 
+## FS9 – Donation Sorting Guide
+
+- **User Action:** The user selects the “Sort My Clothes” option before donating. The app displays categories such as children’s clothing, shoes, etc. The user tags the items they have according to these categories.
+- **System Response:** The system analyzes the photo, automatically tags the items by category, and suggests the best way to distribute them among suitable organizations or campaigns.
+- **Execution Context:** User is logged in, app has access to the device camera and a stable internet connection, backend image recognition is active and up to date.
+
+## FS10 – Home Pickup Request
+
+- **User Action:** The user selects “Home Pickup,” enters their address, preferred time window, and a brief description of the donation bags.
+- **System Response:** The system displays a list of available foundations with their phone numbers or email addresses for direct communication.
+- **Execution Context:** User is logged in, internet connection available, at least one foundation providing pickup services in the area.
+
 ## 9. QS Quality Scenarios 
 
 ### QS1 – Fast Login
@@ -169,7 +181,19 @@ Type 5 – Mixed type | How many users who receive campaign notifications actual
 - **Quality Attributes:** Usability, Accessibility  
 - **App Status and Context:** A visually impaired user navigates the app.  
 - **Changes in the Context:** User activates screen reader or high-contrast mode.  
-- **System Reaction:** The app fully supports accessibility standards, providing readable labels and smooth navigation.  
+- **System Reaction:** The app fully supports accessibility standards, providing readable labels and smooth navigation.
+
+### QS9 – Accurate Clothing Categorization
+- **Quality Attributes:** Accuracy, Usability, Reliability
+- **App Status and Context:** The user uploads photos of clothing items through the “Sort My Clothes” feature.
+- **Changes in the Context:** The system processes images and generates automatic tags for each item.
+- **System Reaction:** At least 90% of the suggested categories must be correct. If the system is uncertain, it must prompt the user to confirm or adjust the category before finalizing.
+
+### QS10 – Accurate Donation Tracking
+- **Quality Attributes:** Reliability, Usability, Performance
+- **App Status and Context:** The user opens the “My Charity Dashboard” to review their past donations and overall impact.
+- **Changes in the Context:** New donations or updates from partner organizations are synced with the app.
+- **System Reaction:** The dashboard must display accurate and up-to-date information within 5 seconds of loading, with no missing or duplicated records, ensuring the user can fully trust the data presented.
 
 ## 10. Ethics
 
