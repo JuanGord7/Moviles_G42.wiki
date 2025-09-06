@@ -103,6 +103,12 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **Changes in the Context:** User applies filters, zooms, or pans.  
 - **System Reaction:** Map tiles and markers load in < 3 seconds on stable connection; filters respond without freezing.
 
+### QS4 – Notification Timeliness
+- **Quality Attributes:** Performance, Usability
+- **App Status and Context:** A new seasonal campaign is created in the admin panel.
+- **Changes in the Context:** A large user segment needs to receive the notification.
+- **System Reaction:** Push notification is delivered to all targeted users within 1 minute.
+
 ## 10. Ethics
 
 ## 11. Collaboration
