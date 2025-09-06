@@ -173,3 +173,4 @@ Type 5 – Mixed type | How many users who receive campaign notifications actual
 
 ## 10. Ethics
 
+[Ethics Component Video](https://youtu.be/7qLtNJskh4c)
