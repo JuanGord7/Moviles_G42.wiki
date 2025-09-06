@@ -103,31 +103,31 @@ Type 5 – Mixed type | How many users who receive campaign notifications actual
 - **System Response:** The system uploads the photo, categorizes the item, and suggests suitable charities that currently need those clothes.
 - **Execution Context:** Donor is logged in, device camera and internet connection available.
 
-## FS6 – Save Favorite Charities
+### FS6 – Save Favorite Charities
 
 - **User Action:** The user visits a charity’s profile and selects “Add to Favorites.”
 - **System Response:** The app saves the charity in the user’s dashboard and enables notifications for updates from that charity.
 - **Execution Context:** User is logged in, app connected to the internet, charity profiles available.
 
-## FS7 – Track Donation Impact
+### FS7 – Track Donation Impact
 
 - **User Action:** The donor opens the "My Charity Dashboard" to view their history of donations and total impact.
 - **System Response:** The system displays metrics such as number of items donated, estimated beneficiaries, and contribution to collective goals.
 - **Execution Context:** Donor is logged in, donation history stored in backend, internet connection available.
 
-## FS8 – Volunteer Sign-Up
+### FS8 – Volunteer Sign-Up
 
 - **User Action:** The user selects the option “Volunteer” in a charity profile and chooses an available activity (e.g., sorting clothes, distribution).
 - **System Response:** The system confirms the sign-up, adds the event to the user’s calendar, and notifies the charity.
 - **Execution Context:** User is logged in, app connected to the internet, charity has posted volunteer opportunities.
 
-## FS9 – Donation Sorting Guide
+### FS9 – Donation Sorting Guide
 
 - **User Action:** The user selects the “Sort My Clothes” option before donating. The app displays categories such as children’s clothing, shoes, etc. The user tags the items they have according to these categories.
 - **System Response:** The system analyzes the photo, automatically tags the items by category, and suggests the best way to distribute them among suitable organizations or campaigns.
 - **Execution Context:** User is logged in, app has access to the device camera and a stable internet connection, backend image recognition is active and up to date.
 
-## FS10 – Home Pickup Request
+### FS10 – Home Pickup Request
 
 - **User Action:** The user selects “Home Pickup,” enters their address, preferred time window, and a brief description of the donation bags.
 - **System Response:** The system displays a list of available foundations with their phone numbers or email addresses for direct communication.
