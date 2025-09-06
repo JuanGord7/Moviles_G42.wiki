@@ -18,6 +18,8 @@ A mobile application that simplifies and motivates clothing donations through fi
 
 - ### **value proposal** 
 
+Our app provides an easy and trustworthy way to donate clothes, helping users free up space at home while directly supporting people in need. Unlike traditional donation methods that are slow, unclear, or inconvenient, our platform connects donors with charities through interactive maps, quick donation options, and impact dashboards. This not only ensures that clothing reaches the right beneficiaries but also motivates users by showing the real difference their contributions make in society and the environment.
+
 ## 2. PAS (Problem – Alternative – Solution)
 Problem (User) | Alternative (What they do today) | Solution (Our app)
 -- | -- | --
