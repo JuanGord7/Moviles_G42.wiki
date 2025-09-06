@@ -143,6 +143,30 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **Changes in the Context:** A large user segment needs to receive the notification.
 - **System Reaction:** Push notification is delivered to all targeted users within 1 minute.
 
+### QS5 – Secure Data Storage
+- **Quality Attributes:** Security, Reliability  
+- **App Status and Context:** User has registered and stored personal data (name, email, donation history).  
+- **Changes in the Context:** A malicious actor attempts unauthorized access.  
+- **System Reaction:** All sensitive user data remains encrypted at rest (AES-256) and access is blocked with alert logs generated.  
+
+### QS6 – High Availability During Campaign Peaks
+- **Quality Attributes:** Availability, Scalability  
+- **App Status and Context:** A national campaign launches and thousands of users open the app simultaneously.  
+- **Changes in the Context:** Spike in concurrent requests.  
+- **System Reaction:** Backend scales automatically, maintaining uptime > 99.9% and response time < 5 seconds.  
+
+### QS7 – Fast Image Upload
+- **Quality Attributes:** Performance, Usability  
+- **App Status and Context:** User is donating clothes using the “Quick Donate” feature.  
+- **Changes in the Context:** User takes a photo and uploads it with a short description.  
+- **System Reaction:** The image is compressed and uploaded in less than 5 seconds on a stable 4G connection, ensuring smooth user experience without app freezing.
+
+### QS8 – Accessibility for All Users
+- **Quality Attributes:** Usability, Accessibility  
+- **App Status and Context:** A visually impaired user navigates the app.  
+- **Changes in the Context:** User activates screen reader or high-contrast mode.  
+- **System Reaction:** The app fully supports accessibility standards, providing readable labels and smooth navigation.  
+
 ## 10. Ethics
 
 ## 11. Collaboration
