@@ -183,11 +183,11 @@ Type 5 – Mixed type | How many users who receive campaign notifications actual
 - **Changes in the Context:** User activates screen reader or high-contrast mode.  
 - **System Reaction:** The app fully supports accessibility standards, providing readable labels and smooth navigation.
 
-### QS9 – Accurate Clothing Categorization
-- **Quality Attributes:** Accuracy, Usability, Reliability
-- **App Status and Context:** The user uploads photos of clothing items through the “Sort My Clothes” feature.
-- **Changes in the Context:** The system processes images and generates automatic tags for each item.
-- **System Reaction:** At least 90% of the suggested categories must be correct. If the system is uncertain, it must prompt the user to confirm or adjust the category before finalizing.
+### QS9 – Quick Tag Save
+- **Quality Attributes:** Usability, Reliability, Performance
+- **App Status and Context:** The user is tagging clothes for a new donation using predefined tags.
+- **Changes in the Context:** The user selects tags and confirms the donation.
+- **System Reaction:** The system saves all selected tags instantly (≤ 1 seconds) and ensures they are accurately stored without missing or duplicate tags. The user receives a brief confirmation message before leaving the screen.
 
 ### QS10 – Accurate Donation Tracking
 - **Quality Attributes:** Reliability, Usability, Performance
