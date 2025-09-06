@@ -121,11 +121,11 @@ Type 5 – Mixed type | How many users who receive campaign notifications actual
 - **System Response:** The system confirms the sign-up, adds the event to the user’s calendar, and notifies the charity.
 - **Execution Context:** User is logged in, app connected to the internet, charity has posted volunteer opportunities.
 
-### FS9 – Donation Sorting Guide
+### FS9 – Tag Clothes for Donation
 
-- **User Action:** The user selects the “Sort My Clothes” option before donating. The app displays categories such as children’s clothing, shoes, etc. The user tags the items they have according to these categories.
-- **System Response:** The system analyzes the photo, automatically tags the items by category, and suggests the best way to distribute them among suitable organizations or campaigns.
-- **Execution Context:** User is logged in, app has access to the device camera and a stable internet connection, backend image recognition is active and up to date.
+- **User Action:** The user chooses one or more predefined tags to describe what they are donating.
+- **System Response:** The system saves the selected tags and links them to the donation record.
+- **Execution Context:** User is logged in, internet connection available, and tags are updated in the backend according to current needs and categories.
 
 ### FS10 – Home Pickup Request
 
