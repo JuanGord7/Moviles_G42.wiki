@@ -73,6 +73,11 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **System Response:** The system saves the appointment and sends a confirmation notification.  
 - **Execution Context:** Donor is logged in, app connected to the internet, donation slots available.  
 
+### FS3 – Locate Nearby Donation Point
+- **User Action:** The donor opens the map and searches for the closest donation location.  
+- **System Response:** The app shows nearby donation points with filters (by cause, opening hours, accessibility).
+- **Execution Context:** Donor is logged in, GPS is enabled and internet connection available.
+
 
 ## 9. QS Quality Scenarios 
 
