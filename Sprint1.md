@@ -94,6 +94,29 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **System Response:** When a campaign starts, the app sends a push notification tailored to the user’s interests.
 - **Execution Context:** User has opted in for notifications, campaigns active in their area.
 
+### FS5 – Quick Donate with Photo
+- **User Action:** The donor clicks the "Quick Donate" button, takes a photo of the clothes, and adds a short description.
+- **System Response:** The system uploads the photo, categorizes the item, and suggests suitable charities that currently need those clothes.
+- **Execution Context:** Donor is logged in, device camera and internet connection available.
+
+## FS6 – Save Favorite Charities
+
+- **User Action:** The user visits a charity’s profile and selects “Add to Favorites.”
+- **System Response:** The app saves the charity in the user’s dashboard and enables notifications for updates from that charity.
+- **Execution Context:** User is logged in, app connected to the internet, charity profiles available.
+
+## FS7 – Track Donation Impact
+
+- **User Action:** The donor opens the "My Charity Dashboard" to view their history of donations and total impact.
+- **System Response:** The system displays metrics such as number of items donated, estimated beneficiaries, and contribution to collective goals.
+- **Execution Context:** Donor is logged in, donation history stored in backend, internet connection available.
+
+## FS8 – Volunteer Sign-Up
+
+- **User Action:** The user selects the option “Volunteer” in a charity profile and chooses an available activity (e.g., sorting clothes, distribution).
+- **System Response:** The system confirms the sign-up, adds the event to the user’s calendar, and notifies the charity.
+- **Execution Context:** User is logged in, app connected to the internet, charity has posted volunteer opportunities.
+
 ## 9. QS Quality Scenarios 
 
 ### QS1 – Fast Login
