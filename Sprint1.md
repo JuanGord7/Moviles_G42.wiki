@@ -97,6 +97,11 @@ Type 5 – Mixed type | At which points in the donation flow do users spend the 
 - **Changes in the Context:** The server generates confirmation of the donation appointment.  
 - **System Reaction:** The app immediately sends a push notification and email confirmation, ensuring 99% delivery success rate.  
 
+### QS3 – Fast Map Loading
+- **Quality Attributes:** Performance, Usability
+- **App Status and Context:** User opens the interactive map to look for donation points.
+- **Changes in the Context:** User applies filters, zooms, or pans.  
+- **System Reaction:** Map tiles and markers load in < 3 seconds on stable connection; filters respond without freezing.
 
 ## 10. Ethics
 
