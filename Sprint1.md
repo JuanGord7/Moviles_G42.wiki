@@ -51,7 +51,7 @@ Companies want to help but there isn’t a unified platform for large and small 
 * [Empathy Map 1](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2002.jpg)
 * [Empathy Map 2](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2005.jpeg)
 * [Empathy Map 3](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2004.png)
-* [Empathy Map 4]()
+* [Empathy Map 4](https://github.com/JuanGord7/Moviles_G42/blob/main/Empathy%20Maps/Empathy%20Map%2006.png)
 
 
 ## 6. Business Questions
