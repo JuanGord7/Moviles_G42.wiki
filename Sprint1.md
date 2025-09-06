@@ -6,7 +6,16 @@
 Every year, large amounts of clothing in good condition are discarded instead of being reused. At the same time, many charities struggle to reach potential donors and communicate their real needs, making it difficult to connect surplus clothing with vulnerable communities.
 - ### **Proposed Solution** 
 A mobile application that simplifies and motivates clothing donations through filters by cause, an interactive map of donation points, quick donation tools, impact dashboards, and charity profiles. The app builds trust and engagement with stories, seasonal campaigns, and personal dashboards, while also offering volunteering options and opportunities for partnerships with brands.
-- ### **Revenue model** 
+- ### **Revenue model**
+
+  * **Featured Allies**: Companies pay to be featured as allies supporting social impact.  
+  * **Sponsored Campaigns**: Brands sponsor seasonal campaigns (e.g., *“500 kids kept warm this winter powered by [Brand]”*).  
+  * **Charity Subscriptions**: Basic listing is free, but charities can pay a subscription for advanced tools such as analytics dashboards, priority visibility, and targeted campaigns.  
+  * **Micro-Donations**: When users donate clothes, they can also add little cash contributions to support app operations.  
+  * **Data Insights**: Aggregated, anonymized data about donation trends can be provided to governments or NGOs for planning social programs.
+  * **Mall Partnerships**: Shopping centers pay to promote donation campaigns within the app, attracting more visitors by linking their physical spaces to social impact initiatives.  
+
+
 - ### **value proposal** 
 
 ## 2. PAS (Problem – Alternative – Solution)
