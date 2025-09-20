@@ -43,7 +43,7 @@ The prototype was implemented in Android and Flutter as a native application, fo
 * Typography: Montserrat (Google Fonts)
 * Style: minimalist and modern, with clear navigation through a BottomNavigationBar.
 
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/5580709f-8692-476a-8e41-ebd960828a97" />
 
 ### Implemented Views
 
