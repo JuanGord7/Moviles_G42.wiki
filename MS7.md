@@ -102,11 +102,11 @@ Each group member implemented at least two views. In total, more than 10 native 
 
 <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/e38e9b7a-7952-4a3d-be38-eafe71db09b6" />
 
-9. Charity Profile (FS6)
-- Visit Charity Profiles and adds them to favorites.
-- Quick option to donate to that charity.
+10. Charity Profile (FS10)
+- Select preferred date, time easily.
+- Confirms appointment and motivates action.
 
-<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/e38e9b7a-7952-4a3d-be38-eafe71db09b6" />
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/e92293c9-d7c6-46eb-b13e-7bf7c9f9cffa" />
 
 
 
