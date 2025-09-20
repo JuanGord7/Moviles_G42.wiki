@@ -96,6 +96,20 @@ Each group member implemented at least two views. In total, more than 10 native 
 
 <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
 
+9. Charity Profile (FS6)
+- Visit Charity Profiles and adds them to favorites.
+- Quick option to donate to that charity.
+
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/e38e9b7a-7952-4a3d-be38-eafe71db09b6" />
+
+9. Charity Profile (FS6)
+- Visit Charity Profiles and adds them to favorites.
+- Quick option to donate to that charity.
+
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/e38e9b7a-7952-4a3d-be38-eafe71db09b6" />
+
+
+
 
 ## Repositorios:
 - Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
