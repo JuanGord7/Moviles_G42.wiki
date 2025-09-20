@@ -3,7 +3,7 @@ Cada año, toneladas de ropa en buen estado terminan en la basura o almacenadas 
 
 Con el fin de responder a esta problemática, nuestro equipo ha desarrollado un prototipo de aplicación móvil nativa, abordado desde dos enfoques tecnológicos complementarios:
 - Implementación en Android (Java/Kotlin): tres integrantes del grupo se enfocaron en la construcción de vistas y funcionalidades en entorno Android nativo, garantizando compatibilidad con la mayoría de dispositivos y explorando el desarrollo tradicional.
-- Implementación en Flutter: dos integrantes del grupo trabajamos en la versión multiplataforma, construyendo las vistas y flujos en Flutter con el fin de demostrar la versatilidad de este framework para generar prototipos funcionales en menor tiempo.
+- Implementación en Flutter: dos integrantes del grupo trabajaron en la versión multiplataforma, construyendo las vistas y flujos en Flutter con el fin de demostrar la versatilidad de este framework para generar prototipos funcionales en menor tiempo.
 
 ## 1. Valor de la solución. 
 Nuestra aplicación móvil de donaciones de ropa aporta valor tanto a donantes, como a fundaciones y a la sociedad en general al facilitar la conexión entre excedentes de ropa y comunidades vulnerables.
@@ -27,6 +27,7 @@ Nuestra aplicación móvil de donaciones de ropa aporta valor tanto a donantes, 
 ## 2. UI/UX aplicado en prototipo nativo.
 
 El prototipo fue implementado en Android y Flutter como aplicación nativa y cumple con los principios de diseño:
+
 **Paleta de colores y diseño**
 * 	Primario: #003137
 * 	Secundario: #6F9AA0
@@ -34,7 +35,8 @@ El prototipo fue implementado en Android y Flutter como aplicación nativa y cum
 * 	Tipografía: Montserrat (Google Fonts).
 * 	Estilo: minimalista y moderno, con navegación clara mediante BottomNavigationBar.
 
-**Vistas implementadas **
+**Vistas implementadas**
+
 Cada integrante del grupo implementó al menos dos vistas. En total se presentan más de 10 vistas nativas:
 1. Mapa con filtros (FS3)
 	* Google Maps integrado.
