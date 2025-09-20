@@ -96,3 +96,7 @@ Each group member implemented at least two views. In total, more than 10 native 
 
 <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
 
+
+## Repositorios:
+- Android:
+- Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
