@@ -25,6 +25,10 @@ Our clothing donation mobile application creates value for donors, foundations, 
 * Intelligent slot recommendation (FS2): automatically suggests the most convenient dates and times based on availability and user location. This makes scheduling easier and reduces cancellations, increasing effective donations.
 * Automatic item categorization and charity matching (FS5): analyzes the photo to classify the type of clothing and recommends charities that currently need those items. This speeds up the donation process and maximizes social impact by directing resources where they are most needed.
 * Adaptive authentication and session management (login) → recognizes returning users, offers quick login options, and maintains secure sessions. This improves login speed, security, and overall user experience, increasing user retention.
+* Charity Profile (FS6): Visit Charity Profiles and adds them to favorites. Users can add charities to their favorites for easy access and have a quick option to make donations directly from the profile.
+* Home Pickup Request (FS10): Select date, time and location easily. The system confirms the appointment and encourages the user to complete the action efficiently.
+
+
 
 ### CAS Features
 * Cloud: cloud storage to centralize donation information and ensure real-time availability.
