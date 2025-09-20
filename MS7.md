@@ -1,1 +1,6 @@
-MS_7
+## Contexto
+Cada año, toneladas de ropa en buen estado terminan en la basura o almacenadas sin uso, mientras que múltiples comunidades y fundaciones sociales enfrentan dificultades para recibir y gestionar donaciones. Esta desconexión entre la oferta (personas con ropa disponible para donar) y la demanda (organizaciones y beneficiarios que la necesitan) genera ineficiencias, pérdida de recursos y una baja confianza en los procesos de donación tradicionales.
+
+Nuestra propuesta consiste en una aplicación móvil nativa desarrollada en Flutter que simplifica y moderniza el proceso de donación de ropa. La app integra un mapa interactivo con filtros, un dashboard de impacto personal y colectivo, un sistema de notificaciones de campañas activas y un módulo de etiquetado de prendas que facilita la clasificación y gestión logística.
+
+De esta manera, buscamos ofrecer una experiencia intuitiva, confiable y transparente, donde los usuarios no solo donen, sino que también puedan visualizar el impacto real de sus aportes, fortaleciendo así la confianza y motivación hacia la acción social.
