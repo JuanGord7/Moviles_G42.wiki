@@ -39,17 +39,17 @@ El prototipo fue implementado en Android y Flutter como aplicación nativa y cum
 
 Cada integrante del grupo implementó al menos dos vistas. En total se presentan más de 10 vistas nativas:
 1. Mapa con filtros (FS3)
-	* Google Maps integrado.
-        * Filtros dinámicos por causa, accesibilidad y horario.
+   *       Google Maps integrado.
+   *       Filtros dinámicos por causa, accesibilidad y horario.
 2. Dashboard de impacto (FS7)
-* 	Tarjetas con métricas.
-* 	Gráficas representando número de donaciones, campañas apoyadas y beneficiarios.
+   * 	Tarjetas con métricas.
+   * 	Gráficas representando número de donaciones, campañas apoyadas y beneficiarios.
 3. Notificaciones de campañas (FS4)
-* 	Lista de campañas activas.
-* 	Posibilidad de acceder a más información.
+   * 	Lista de campañas activas.
+   * 	Posibilidad de acceder a más información.
 4. Etiquetado de donación (FS9)
-* 	Campo de texto y chips para clasificar prendas.
-* 	Se almacenan etiquetas seleccionadas.
+   * 	Campo de texto y chips para clasificar prendas.
+   * 	Se almacenan etiquetas seleccionadas.
 5. Pantalla de bienvenida/login (opcional)
-* 	Refuerza el flujo de usuario y da inicio al journey de donación.
+   * 	Refuerza el flujo de usuario y da inicio al journey de donación.
 
