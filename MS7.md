@@ -76,23 +76,23 @@ Each group member implemented at least two views. In total, more than 10 native 
 - Reinforces the user flow.
 - Initiates the donation journey.
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/440e8d2e-94c0-4d0e-a723-e6e7919c54f6" />
+<img width="1080" height="2200" alt="image" src="https://github.com/user-attachments/assets/440e8d2e-94c0-4d0e-a723-e6e7919c54f6" />
 
 6. User Registration
 - Validates input and creates account.
 - Welcomes user and starts donation journey.
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/de789ff1-2d55-4e4e-9184-9612ba1fa974" />
+<img width="1080" height="2200" alt="image" src="https://github.com/user-attachments/assets/de789ff1-2d55-4e4e-9184-9612ba1fa974" />
 
 7. Schedule a Clothing Donation
 - Select date, time, and type easily.
 - Confirms appointment and motivates action.
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/8fcc8c60-cfe8-4aee-b99d-6af22e9598e8" />
+<img width="1080" height="2200" alt="image" src="https://github.com/user-attachments/assets/8fcc8c60-cfe8-4aee-b99d-6af22e9598e8" />
 
 8. Quick Donate with Photo
 - Capture and upload items quickly.
 - Categorizes clothes and suggests charities.
 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
+<img width="1080" height="2200" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
 
