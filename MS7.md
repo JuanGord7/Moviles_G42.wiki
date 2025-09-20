@@ -98,5 +98,5 @@ Each group member implemented at least two views. In total, more than 10 native 
 
 
 ## Repositorios:
-- Android:
+- Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
 - Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
