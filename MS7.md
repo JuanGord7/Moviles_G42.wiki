@@ -27,15 +27,14 @@ Nuestra aplicación móvil de donaciones de ropa aporta valor tanto a donantes, 
 ## 2. UI/UX aplicado en prototipo nativo.
 
 El prototipo fue implementado en Android y Flutter como aplicación nativa y cumple con los principios de diseño:
-* 	Paleta de colores:
+**Paleta de colores y diseño**
 * 	Primario: #003137
 * 	Secundario: #6F9AA0
 * 	Fondo: #AFC7CA
 * 	Tipografía: Montserrat (Google Fonts).
 * 	Estilo: minimalista y moderno, con navegación clara mediante BottomNavigationBar.
 
-Vistas implementadas 
-
+**Vistas implementadas **
 Cada integrante del grupo implementó al menos dos vistas. En total se presentan más de 10 vistas nativas:
 1. Mapa con filtros (FS3)
 	* Google Maps integrado.
