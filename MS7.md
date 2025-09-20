@@ -39,6 +39,8 @@ The prototype was implemented in Android and Flutter as a native application, fo
 * Typography: Montserrat (Google Fonts)
 * Style: minimalist and modern, with clear navigation through a BottomNavigationBar.
 
+
+
 ### Implemented Views
 
 Each group member implemented at least two views. In total, more than 10 native views are presented:
