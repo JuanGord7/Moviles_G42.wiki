@@ -52,47 +52,47 @@ Each group member implemented at least two views. In total, more than 10 native 
 - Integrated Google Maps.
 - Dynamic filters by cause, accessibility, and schedule.
 
-![Imagen de WhatsApp 2025-09-20 a las 03 14 31_28c0e795](https://github.com/user-attachments/assets/e5796fa3-6286-4e36-b6ab-a8417318c501)
+<img src="https://github.com/user-attachments/assets/e5796fa3-6286-4e36-b6ab-a8417318c501" alt="Imagen de WhatsApp" width="300">
 
 2. Impact dashboard (FS7)
 - Metric cards.
 - Charts showing donations, supported campaigns, and beneficiaries.
 
-![Imagen de WhatsApp 2025-09-20 a las 03 14 31_ff4988f8](https://github.com/user-attachments/assets/93d9f277-d22f-4f15-ac06-968af31ec6fe)
+<img src="https://github.com/user-attachments/assets/93d9f277-d22f-4f15-ac06-968af31ec6fe" alt="Imagen de WhatsApp" width="300">
 
 3. Campaign notifications (FS4)
 - List of active campaigns.
 - Option to access more detailed information.
 
-![Imagen de WhatsApp 2025-09-20 a las 03 14 32_a0610d4d](https://github.com/user-attachments/assets/036709ee-60fb-4a78-8a69-9762fab6c939)
+<img src="https://github.com/user-attachments/assets/036709ee-60fb-4a78-8a69-9762fab6c939" alt="Imagen de WhatsApp" width="300">
 
 4. Donation tagging (FS9)
 - Text field and chips to classify clothing items.
 - Selected tags are stored for donation records.
 
-![Imagen de WhatsApp 2025-09-20 a las 03 14 32_fdbaa377](https://github.com/user-attachments/assets/1587387d-5545-4850-af7c-6c0f383317aa)
+<img src="https://github.com/user-attachments/assets/1587387d-5545-4850-af7c-6c0f383317aa" alt="Imagen de WhatsApp" width="300">
 
 5. Welcome/Login screen (optional)
 - Reinforces the user flow.
 - Initiates the donation journey.
 
-<img width="780" height="1800" alt="image" src="https://github.com/user-attachments/assets/440e8d2e-94c0-4d0e-a723-e6e7919c54f6" />
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/440e8d2e-94c0-4d0e-a723-e6e7919c54f6" />
 
 6. User Registration
 - Validates input and creates account.
 - Welcomes user and starts donation journey.
 
-<img width="780" height="1800" alt="image" src="https://github.com/user-attachments/assets/de789ff1-2d55-4e4e-9184-9612ba1fa974" />
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/de789ff1-2d55-4e4e-9184-9612ba1fa974" />
 
 7. Schedule a Clothing Donation
 - Select date, time, and type easily.
 - Confirms appointment and motivates action.
 
-<img width="780" height="1800" alt="image" src="https://github.com/user-attachments/assets/8fcc8c60-cfe8-4aee-b99d-6af22e9598e8" />
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/8fcc8c60-cfe8-4aee-b99d-6af22e9598e8" />
 
 8. Quick Donate with Photo
 - Capture and upload items quickly.
 - Categorizes clothes and suggests charities.
 
-<img width="780" height="1800" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
 
