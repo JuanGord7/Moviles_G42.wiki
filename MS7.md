@@ -21,6 +21,10 @@ Our clothing donation mobile application creates value for donors, foundations, 
 * Impact dashboard (FS7): motivates users by showing contribution metrics (number of garments, beneficiaries, etc.) ->fosters loyalty.
 * Campaign notifications (FS4): keeps donors informed of urgent needs -> increases active participation.
 * Donation tagging (FS9): enables automatic classification -> improves logistics and ensures clothing reaches those who need it most.
+* Smart input validation and personalized welcome (FS1): automatically validates email and password format to prevent errors, displays a personalized welcome message. This enhances user onboarding experience and increases trust in the app.
+* Intelligent slot recommendation (FS2): automatically suggests the most convenient dates and times based on availability and user location. This makes scheduling easier and reduces cancellations, increasing effective donations.
+* Automatic item categorization and charity matching (FS5): analyzes the photo to classify the type of clothing and recommends charities that currently need those items. This speeds up the donation process and maximizes social impact by directing resources where they are most needed.
+* Adaptive authentication and session management (login) → recognizes returning users, offers quick login options, and maintains secure sessions. This improves login speed, security, and overall user experience, increasing user retention.
 
 ### CAS Features
 * Cloud: cloud storage to centralize donation information and ensure real-time availability.
@@ -47,16 +51,48 @@ Each group member implemented at least two views. In total, more than 10 native 
 1. Map with filters (FS3)
 - Integrated Google Maps.
 - Dynamic filters by cause, accessibility, and schedule.
+
+![Imagen de WhatsApp 2025-09-20 a las 03 14 31_28c0e795](https://github.com/user-attachments/assets/e5796fa3-6286-4e36-b6ab-a8417318c501)
+
 2. Impact dashboard (FS7)
 - Metric cards.
 - Charts showing donations, supported campaigns, and beneficiaries.
+
+![Imagen de WhatsApp 2025-09-20 a las 03 14 31_ff4988f8](https://github.com/user-attachments/assets/93d9f277-d22f-4f15-ac06-968af31ec6fe)
+
 3. Campaign notifications (FS4)
 - List of active campaigns.
 - Option to access more detailed information.
+
+![Imagen de WhatsApp 2025-09-20 a las 03 14 32_a0610d4d](https://github.com/user-attachments/assets/036709ee-60fb-4a78-8a69-9762fab6c939)
+
 4. Donation tagging (FS9)
 - Text field and chips to classify clothing items.
 - Selected tags are stored for donation records.
+
+![Imagen de WhatsApp 2025-09-20 a las 03 14 32_fdbaa377](https://github.com/user-attachments/assets/1587387d-5545-4850-af7c-6c0f383317aa)
+
 5. Welcome/Login screen (optional)
 - Reinforces the user flow.
 - Initiates the donation journey.
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/440e8d2e-94c0-4d0e-a723-e6e7919c54f6" />
+
+6. User Registration
+- Validates input and creates account.
+- Welcomes user and starts donation journey.
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/de789ff1-2d55-4e4e-9184-9612ba1fa974" />
+
+7. Schedule a Clothing Donation
+- Select date, time, and type easily.
+- Confirms appointment and motivates action.
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/8fcc8c60-cfe8-4aee-b99d-6af22e9598e8" />
+
+8. Quick Donate with Photo
+- Capture and upload items quickly.
+- Categorizes clothes and suggests charities.
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b0bd61eb-1dfa-45ae-a74e-f68f2d1e76c7" />
 
