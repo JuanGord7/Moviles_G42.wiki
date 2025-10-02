@@ -1,6 +1,6 @@
 # Sprint 2 - App Implementation
 
-##  Business Questions – Sprint 2
+##  Business Questions
 
 In Sprint 1, the BQs we proposed were more general, helping us to explore the main categories (telemetry, user experience, feature analysis, data value, and mixed).
 
@@ -22,3 +22,11 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 | What types of clothing are donated the most by season or region? | Type 4 – Data Value | Helps NGOs prepare targeted campaigns and logistics planning. | Stacked bar chart by clothing type/region. | FS9 – Donation tagging |
 | Do crashes during photo upload reduce the overall donation completion rate? | Type * – Mixed | Links technical issues with user experience outcomes. | Correlation between crashes and funnel drop-off. | FS9 – Donation tagging |
 | Do users prefer scheduling a home pickup or delivering donations at physical points? | Type 3 – Features Analysis | Evaluates comparative usefulness of FS10 vs FS3. | % of donations per method, comparative chart. | FS10 – Home pickup + FS3 – Map with filters |
+
+##  Analytics pipeline (AP)
+...
+##  Architectural design (AD)
+...
+## List of implemented features (IF)
+
+
