@@ -2,14 +2,13 @@
 
 ##  Business Questions – Sprint 2
 
-Business Questions (BQs) guide how our team collects, processes, and visualizes data in Recyclothes.  
-Each BQ is classified into one of five types:  
-- **Type 1 – Telemetry:** app performance and stability.  
-- **Type 2 – User Experience:** flows, accessibility, re-engagement.  
-- **Type 3 – Features Analysis:** which features drive value, which can be improved or removed.  
-- **Type 4 – Data Value:** external/strategic insights for NGOs, sponsors, and society.  
-- **Type * – Mixed:** combines two or more categories.  
+In Sprint 1, the BQs we proposed were more general, helping us to explore the main categories (telemetry, user experience, feature analysis, data value, and mixed).
 
+For Sprint 2, we refined and improved these BQs in two main ways:
+1. More actionable and measurable: We reformulated questions to avoid yes/no formats and to ensure that each one can be answered with concrete data and visualizations.
+2. Direct alignment with implemented features: Each BQ is now explicitly connected to one or more features developed in Sprint 1 (e.g., FS3 – Map with filters, FS7 – Impact dashboard, FS9 – Donation tagging, FS10 – Home pickup).
+
+This evolution shows continuity: the initial BQs guided our design, and now the refined BQs validate our implementation with specific data-driven insights.
 
 | **Business Question** | **Type** | **Rationale** | **Visualization / Metric** | **Associated Feature (FS)** |
 |------------------------|----------|---------------|-----------------------------|------------------------------|
