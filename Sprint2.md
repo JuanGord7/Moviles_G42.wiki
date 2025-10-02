@@ -29,4 +29,44 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 ...
 ## List of implemented features (IF)
 
+1. **FS1 – User Registration**
+   - Users can register with email and password.
+   - Input is validated, account is created, and a welcome message is displayed.
+
+2. **FS2 – Schedule a Clothing Donation**
+   - Donors can choose a date, time, and type of clothes to donate.
+   - The system saves the appointment and sends a confirmation notification.
+
+3. **FS3 – Locate Nearby Donation Point**
+   - Interactive map shows the nearest donation locations using GPS.
+   - Includes filters by cause, opening hours, and accessibility options.
+
+4. **FS4 – Get Seasonal Campaign Notifications**
+   - Users opt in for campaign notifications in settings.
+   - The app sends push alerts when campaigns start in the user’s area.
+
+5. **FS5 – Quick Donate with Photo**
+   - Donors can quickly donate by taking a photo of clothes and adding a description.
+   - The app uploads the photo, categorizes items, and suggests suitable charities.
+
+6. **FS6 – Save Favorite Charities**
+   - Users can add a charity to their favorites list.
+   - Favorite charities appear in the dashboard and send update notifications.
+
+7. **FS7 – Track Donation Impact**
+   - Users can open their personal dashboard to view donation history.
+   - Displays total items donated, estimated beneficiaries, and progress toward collective goals.
+
+8. **FS8 – Volunteer Sign-Up**
+   - Users can register as volunteers through charity profiles.
+   - Confirms participation, adds the event to the user’s calendar, and notifies the charity.
+
+9. **FS9 – Tag Clothes for Donation**
+   - Users can tag their donations with predefined categories (e.g., shirts, jackets).
+   - The system saves tags and links them to donation records.
+
+10. **FS10 – Home Pickup Request**
+    - Users can request a home pickup by entering their address and preferred time.
+    - The system shows available foundations offering pickup services with contact information.
+
 
