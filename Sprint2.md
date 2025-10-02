@@ -1,4 +1,4 @@
-# Sprint 2 
+# Sprint 2 - App Implementation
 
 ##  Business Questions – Sprint 2
 
