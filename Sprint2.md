@@ -35,9 +35,9 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
    - Users can register with email and password.
    - Input is validated, account is created, and a welcome message is displayed.
 
-2. **FS2 – Schedule a Clothing Donation**
-   - Donors can choose a date, time, and type of clothes to donate.
-   - The system saves the appointment and sends a confirmation notification.
+2. **FS2 – User Login**
+   - Users can login with email and password.
+   - Input is validated and the user can enter to the home page in their own account.
 
 3. **FS3 – Locate Nearby Donation Point**
    - Interactive map shows the nearest donation locations using GPS.
@@ -51,23 +51,19 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
    - Donors can quickly donate by taking a photo of clothes and adding a description.
    - The app uploads the photo, categorizes items, and suggests suitable charities.
 
-6. **FS6 – Save Favorite Charities**
-   - Users can add a charity to their favorites list.
-   - Favorite charities appear in the dashboard and send update notifications.
+6. **FS6 – Donation notifications**
+   - The system detects when the user has made any donation.
+   - When the user just made a donation, the app sends a notification showing that the user completed the donation and shows the date of the donation.
 
 7. **FS7 – Track Donation Impact**
    - Includes a monthly list of all user donations to highlight recent activity and community impact.
 
-8. **FS8 – Volunteer Sign-Up**
-   - Users can register as volunteers through charity profiles.
-   - Confirms participation, adds the event to the user’s calendar, and notifies the charity.
+8. **FS8 – Last month donations**
+   - The app adds to the home page the donations made by the user in the last month.
+
 
 9. **FS9 – Tag Clothes for Donation**
    - Users can tag their donations with predefined categories (e.g., shirts, jackets).
    - The system saves tags and links them to donation records.
-
-10. **FS10 – Home Pickup Request**
-    - Users can request a home pickup by entering their address and preferred time.
-    - The system shows available foundations offering pickup services with contact information.
 
 
