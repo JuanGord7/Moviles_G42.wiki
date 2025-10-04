@@ -27,57 +27,6 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 
 ##  Analytics pipeline (AP)
 
-flowchart LR
-  subgraph Client["Android app (Compose)"]
-    A1[FS1/FS2 Auth events]:::e
-    A2[FS3 Map interactions]:::e
-    A3[FS5 Donation started/complete]:::e
-    A4[FS6/FS4 Notif opens]:::e
-  end
-
-  subgraph Firebase
-    FAuth[(Firebase Auth)]
-    FStore[(Firestore\n(donations, users, Engagement))]
-    FCM[(FCM)]
-    FAn[(Firebase Analytics SDK)]
-    GCS[(Cloud Storage\n(images))]
-  end
-
-  subgraph Streaming / ETL
-    EXP[BigQuery Export<br/> (Analytics → BigQuery)]:::svc
-    CF1[Cloud Functions\n(triggers on Firestore writes)]:::svc
-    PS[(Pub/Sub)]:::svc
-    DF[Dataflow / Cloud Run ETL\n(optional enrichment)]:::svc
-  end
-
-  subgraph Warehouse
-    BQraw[(BigQuery RAW)]:::db
-    BQstg[(BigQuery STG)]:::db
-    BQm[(BigQuery MARTS)]:::db
-  end
-
-  subgraph BI & Activation
-    LS[Looker Studio / BI]:::svc
-    ADHOC[Notebooks / ad-hoc SQL]:::svc
-    CF2[Cloud Functions: Segments → FCM]:::svc
-  end
-
-  %% edges
-  Client -->|login/register| FAuth
-  Client -->|donation, map, notif events| FAn
-  Client -->|donation photos| GCS
-  Client -->|donation records| FStore
-  FStore -- onWrite --> CF1 --> PS --> DF --> BQraw
-  FAn -- daily export --> EXP --> BQraw
-  BQraw -->|dbt models| BQstg --> BQm
-  BQm --> LS
-  BQm --> ADHOC
-  BQm -->|inactivity segments / goals| CF2 --> FCM
-
-classDef e fill:#EEF,stroke:#557
-classDef svc fill:#F7F3,stroke:#999
-classDef db fill:#FFF,stroke:#333,stroke-width:2px
-
 
 
 ##  Architectural design (AD)
