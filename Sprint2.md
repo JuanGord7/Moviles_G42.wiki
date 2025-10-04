@@ -56,8 +56,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
    - Favorite charities appear in the dashboard and send update notifications.
 
 7. **FS7 – Track Donation Impact**
-   - Users can open their personal dashboard to view donation history.
-   - Displays total items donated, estimated beneficiaries, and progress toward collective goals.
+   - Includes a monthly list of all user donations to highlight recent activity and community impact.
 
 8. **FS8 – Volunteer Sign-Up**
    - Users can register as volunteers through charity profiles.
