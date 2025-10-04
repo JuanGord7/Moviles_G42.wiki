@@ -12,7 +12,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 
 | **Business Question** | **Type** | **Rationale** | **Visualization / Metric** | **Associated Feature (FS)** |
 |------------------------|----------|---------------|-----------------------------|------------------------------|
-| Type 2 – User Experience | Enables re-engagement campaigns and personalized reminders. | Retention curve, histogram. | FS4 – Inactivity Donation Notifications |
+| How many days have passed since a user’s last donation? | Type 2 – User Experience | Enables re-engagement campaigns and personalized reminders. | Retention curve, histogram. | FS4 – Inactivity Donation Notifications |
 | How many donations have been made by all users this month? | Type 2 – User Experience | Provides feedback on community activity and fosters collective impact awareness. | Global KPI counter, trend line, bar chart by week. | FS7 – Track Donation Impact |
 | What is the closest charity to the user’s current location? | Type 2 – User Experience | Improves convenience by suggesting the nearest donation option. | Map with distance markers, nearest point metric. | FS3 – Locate Nearby Donation Point |
 | Do users prefer scheduling a home pickup or delivering donations at physical points? | Type 3 – Features Analysis | Evaluates comparative usefulness of FS10 vs FS3. | % of donations per method, comparative chart. | FS10 – Home pickup + FS3 – Map with filters |
