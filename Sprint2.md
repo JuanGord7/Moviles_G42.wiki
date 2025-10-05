@@ -19,6 +19,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 | At what times of the day are most donations made? | Type 2 – Behavioral Insight | Helps identify the time ranges (morning, afternoon, night) when users are more active, enabling the optimization of notifications, campaigns, and scheduling recommendations. | Bar chart segmented by time range (Morning, Afternoon, Night) | FS7 – Dashboard: Donation Time Analysis |
 ##  Analytics pipeline (AP)
 
+<img width="1029" height="472" alt="pipeline drawio" src="https://github.com/user-attachments/assets/960fc0b0-e854-49b3-9e64-2d4333f5165f" />
 
 
 ##  Architectural design (AD)
