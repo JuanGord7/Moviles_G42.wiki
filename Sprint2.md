@@ -44,11 +44,11 @@ Display alerts | MyFirebaseMessagingService | NotificationsViewModel / Home bott
 
 Pattern / Tactic | Where used | Why
 -- | -- | --
-MVVM + Repository | UI ↔ ViewModels ↔ Repositories | Separation of concerns, testability, single source of truth
-Observer (reactive StateFlow) | ViewModels → UI | Real-time, lifecycle-aware updates
+MVVM + Repository | UI <-> ViewModels <-> Repositories | Separation of concerns, testability, single source of truth
+Observer | ViewModels -> UI | Real time, lifecycle aware updates
 Service abstraction | MyFirebaseMessagingService, Google Maps | Isolate SDK/platform from domain
-DTO/Mapping | Repositories ↔ Firestore/Storage | Decouple app models from backend schema
-Idempotent writes + serverTimestamp | DonationRepository | Consistent ordering and resilience
+DTO/Mapping | Repositories <-> Firestore/Storage | Decouple app models from backend schema
+serverTimestamp | DonationRepository | Consistent ordering and resilience
 Dependency inversion | UI depends on repos instead of SDKs | Easier testing and backend swaps
 
 
