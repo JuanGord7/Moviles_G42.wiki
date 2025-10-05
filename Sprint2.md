@@ -27,7 +27,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 Component | Description | Responsibilities | Interaction / Flow
 -- | -- | -- | --
 UI Screen (Android Compose) | Represents the user interface where users interact with the app. | Collects user input for login, register, or donations and displays data updates. | Sends user actions to the ViewModel.
-ViewModel | Acts as the mediator between the UI and the Repository layer. | Handles logic, manages UI state, and triggers repository operations (register, login, donation). | Receives input from the UI and calls repository functions asynchronously.
+ViewModel | Acts as the mediator between the UI and the Repository layer. | Handles logic, manages UI state, and triggers repository operations (register, login, donation). | Receives input from the UI and calls repository functions.
 User/Donation Repository | Central layer that connects the app logic with Firebase services. | Executes authentication through Firebase Auth, writes and reads data in Firestore, and uploads structured data to Cloud Storage. | Communicates with Firebase Auth, Firestore, and Cloud Storage using coroutines.
 Firebase Auth | Firebase authentication service. | Manages user registration and login, and issues ID tokens. | Sends tokens to the Repository for validating user identity and session.
 Firestore | Cloud Firestore database used by the app. | Stores user profiles and donation data; enforces access using security rules. | Receives data requests from Repository and applies read/write permissions.
