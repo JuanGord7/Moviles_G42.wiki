@@ -38,7 +38,7 @@ Security Rules | Firebase Firestore and Storage security layer. | Ensures users 
 
 ##  Architectural design (AD)
 
-<img width="1285" height="1128" alt="arqui drawio" src="https://github.com/user-attachments/assets/439ad0cb-25e1-4fc1-b12d-64825b4a021a" />
+<img width="1285" height="1128" alt="arqui drawio" src="https://github.com/user-attachments/assets/f30fd73c-e7af-4dfa-b42b-9139156f7ddd" />
 
 
 
