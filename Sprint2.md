@@ -17,9 +17,23 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 | What is the closest charity to the user’s current location? | Type 2 – User Experience | Improves convenience by suggesting the nearest donation option. | Map with distance markers, nearest point metric. | FS3 – Locate Nearby Donation Point |
 | Do users prefer scheduling a home pickup or delivering donations at physical points? | Type 3 – Features Analysis | Evaluates comparative usefulness of FS10 vs FS3. | % of donations per method, comparative chart. | FS10 – Home pickup + FS3 – Map with filters |
 | At what times of the day are most donations made? | Type 2 – Behavioral Insight | Helps identify the time ranges (morning, afternoon, night) when users are more active, enabling the optimization of notifications, campaigns, and scheduling recommendations. | Bar chart segmented by time range (Morning, Afternoon, Night) | FS7 – Dashboard: Donation Time Analysis |
+
+
 ##  Analytics pipeline (AP)
 
 <img width="1029" height="472" alt="pipeline drawio" src="https://github.com/user-attachments/assets/960fc0b0-e854-49b3-9e64-2d4333f5165f" />
+
+
+Component | Description | Responsibilities | Interaction / Flow
+-- | -- | -- | --
+UI Screen (Android Compose) | Represents the user interface where users interact with the app. | Collects user input for login, register, or donations and displays data updates. | Sends user actions to the ViewModel.
+ViewModel | Acts as the mediator between the UI and the Repository layer. | Handles logic, manages UI state, and triggers repository operations (register, login, donation). | Receives input from the UI and calls repository functions asynchronously.
+User/Donation Repository | Central layer that connects the app logic with Firebase services. | Executes authentication through Firebase Auth, writes and reads data in Firestore, and uploads structured data to Cloud Storage. | Communicates with Firebase Auth, Firestore, and Cloud Storage using coroutines.
+Firebase Auth | Firebase authentication service. | Manages user registration and login, and issues ID tokens. | Sends tokens to the Repository for validating user identity and session.
+Firestore | Cloud Firestore database used by the app. | Stores user profiles and donation data; enforces access using security rules. | Receives data requests from Repository and applies read/write permissions.
+Cloud Storage | Cloud file storage managed by Firebase. | Used to upload and store structured data (text/JSON) related to donations, since image uploads are not implemented. | Repository uploads backup or detailed donation information as text.
+Security Rules | Firebase Firestore and Storage security layer. | Ensures users only access their own data, validating ID tokens for secure operations. | Validates each read/write operation triggered by the Repository.
+
 
 
 ##  Architectural design (AD)
