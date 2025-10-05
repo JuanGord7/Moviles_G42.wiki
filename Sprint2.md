@@ -20,8 +20,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 
 
 ##  Analytics pipeline (AP)
-
-<img width="1029" height="472" alt="pipeline drawio" src="https://github.com/user-attachments/assets/960fc0b0-e854-49b3-9e64-2d4333f5165f" />
+* [Analytic pipeline](https://github.com/JuanGord7/Moviles_G42/blob/main/Analytics%20Pipelines/Analityc%20pipeline.png)
 
 
 Component | Description | Responsibilities | Interaction / Flow
