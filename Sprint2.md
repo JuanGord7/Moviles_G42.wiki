@@ -23,7 +23,52 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 
 ##  Architectural design (AD)
 
-Architecture layers
+<img width="1285" height="1128" alt="arqui drawio" src="https://github.com/user-attachments/assets/439ad0cb-25e1-4fc1-b12d-64825b4a021a" />
+
+
+**Architecture layers**
+
+
+Layer | Components | Responsibilities | Interacts with
+-- | -- | -- | --
+UI (Activities/Compose) | HomePageActivity, LoginActivity, RegisterActivity, QuickDonationActivity, InteractiveMapActivity | Render screens, collect user input, trigger ViewModel actions | ViewModels
+ViewModels | DonationViewModel, NotificationsViewModel | Orchestrate use cases, expose StateFlow to UI, call repositories | UI, Repositories
+Repositories | UserRepository, DonationRepository, NotificationRepository | Encapsulate data/network access, map models | Firebase services
+App Services | MyFirebaseMessagingService, Google Maps | Push notification channel, location/map utilities | UI, Repositories, Firebase
+Firebase Backend | Auth, Firestore, Cloud Storage, FCM | Identity, database, file storage, push delivery | Repositories, FCM service
+
+**Data flow**
+
+Step | From | To | Purpose
+-- | -- | -- | --
+Auth | Login/Register UI | Firebase Auth | Create or sign in user
+Donate | QuickDonationActivity -> DonationViewModel | DonationRepository -> Firestore | Persist donation and image
+Monthly list | HomePageActivity -> DonationViewModel | DonationRepository -> Firestore listener | Load and keep the month donations
+Map | InteractiveMapActivity | Google Maps SDK | Show donation points and filters
+Notifications | Firestore events / schedulers | NotificationsRepository -> FCM -> MyFirebaseMessagingService | Send/receive push alerts
+Display alerts | MyFirebaseMessagingService | NotificationsViewModel / Home bottom sheet | Show notification history and last donation time
+
+
+**Design patterns and tactics**
+
+Pattern / Tactic | Where used | Why
+-- | -- | --
+MVVM + Repository | UI ↔ ViewModels ↔ Repositories | Separation of concerns, testability, single source of truth
+Observer (reactive StateFlow) | ViewModels → UI | Real-time, lifecycle-aware updates
+Service abstraction | MyFirebaseMessagingService, Google Maps | Isolate SDK/platform from domain
+DTO/Mapping | Repositories ↔ Firestore/Storage | Decouple app models from backend schema
+Idempotent writes + serverTimestamp | DonationRepository | Consistent ordering and resilience
+Dependency inversion | UI depends on repos instead of SDKs | Easier testing and backend swaps
+
+
+**Firebase services**
+
+Firebase Service | Used by | Key data
+-- | -- | --
+Auth | UserRepository | User accounts (email/password)
+Firestore | DonationRepository, NotificationsRepository | donations, engagement, indexed queries
+Cloud Storage | DonationRepository | Donation images
+FCM | NotificationsRepository, MyFirebaseMessagingService | Push messages and tokens
 
 
 
