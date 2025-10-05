@@ -26,16 +26,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 <img width="1285" height="1128" alt="arqui drawio" src="https://github.com/user-attachments/assets/439ad0cb-25e1-4fc1-b12d-64825b4a021a" />
 
 
-**Architecture layers**
 
-
-Layer | Components | Responsibilities | Interacts with
--- | -- | -- | --
-UI (Activities/Compose) | HomePageActivity, LoginActivity, RegisterActivity, QuickDonationActivity, InteractiveMapActivity | Render screens, collect user input, trigger ViewModel actions | ViewModels
-ViewModels | DonationViewModel, NotificationsViewModel | Orchestrate use cases, expose StateFlow to UI, call repositories | UI, Repositories
-Repositories | UserRepository, DonationRepository, NotificationRepository | Encapsulate data/network access, map models | Firebase services
-App Services | MyFirebaseMessagingService, Google Maps | Push notification channel, location/map utilities | UI, Repositories, Firebase
-Firebase Backend | Auth, Firestore, Cloud Storage, FCM | Identity, database, file storage, push delivery | Repositories, FCM service
 
 **Data flow**
 
@@ -71,14 +62,6 @@ Cloud Storage | DonationRepository | Donation images
 FCM | NotificationsRepository, MyFirebaseMessagingService | Push messages and tokens
 
 
-
-Layer | Components | Responsibilities | Interacts with
--- | -- | -- | --
-UI (Activities/Compose) | HomePageActivity, LoginActivity, RegisterActivity, QuickDonationActivity, InteractiveMapActivity | Render screens, collect user input, trigger ViewModel actions | ViewModels
-ViewModels | DonationViewModel, NotificationsViewModel | Orquestan casos de uso, exponen StateFlow a la UI, llaman repositorios | UI, Repositories
-Repositories | UserRepository, DonationRepository, NotificationRepository | Encapsulan acceso a datos y red, transforman modelos | Firebase services
-App Services | MyFirebaseMessagingService, Google Maps | Canal de notificaciones push, utilidades de localización/mapa | UI, Repos, Firebase
-Firebase Backend | Auth, Firestore, Cloud Storage, FCM | Identidad, base de datos, almacenamiento de imágenes, entrega de push | Repositories, FCM service
 
 
 ## List of implemented features (IF)
