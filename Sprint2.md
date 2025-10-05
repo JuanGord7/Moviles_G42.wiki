@@ -116,3 +116,7 @@ FCM | NotificationsRepository, MyFirebaseMessagingService | Push messages and to
    - Users can tag their donations with predefined categories (e.g., shirts, jackets).
    - The system saves tags and links them to donation records.
 
+
+## Repositories:
+- Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
+- Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
