@@ -49,7 +49,7 @@ Step | From | To | Purpose
 Auth | Login/Register UI | Firebase Auth | Create or sign in user
 Donate | QuickDonationActivity -> DonationViewModel | DonationRepository -> Firestore | Persist donation and image
 Monthly list | HomePageActivity -> DonationViewModel | DonationRepository -> Firestore listener | Load and keep the month donations
-Map | InteractiveMapActivity | Google Maps SDK | Show donation points and filters
+Map | InteractiveMapActivity -> DonationMapViewModel | Google Maps SDK | Show donation points and filters
 Notifications | Firestore events / schedulers | NotificationsRepository -> FCM -> MyFirebaseMessagingService | Send/receive push alerts
 Display alerts | MyFirebaseMessagingService | NotificationsViewModel / Home bottom sheet | Show notification history and last donation time
 
