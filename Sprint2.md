@@ -23,7 +23,20 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 
 
 ##  Architectural design (AD)
-...
+
+Architecture layers
+
+
+
+Layer | Components | Responsibilities | Interacts with
+-- | -- | -- | --
+UI (Activities/Compose) | HomePageActivity, LoginActivity, RegisterActivity, QuickDonationActivity, InteractiveMapActivity | Render screens, collect user input, trigger ViewModel actions | ViewModels
+ViewModels | DonationViewModel, NotificationsViewModel | Orquestan casos de uso, exponen StateFlow a la UI, llaman repositorios | UI, Repositories
+Repositories | UserRepository, DonationRepository, NotificationRepository | Encapsulan acceso a datos y red, transforman modelos | Firebase services
+App Services | MyFirebaseMessagingService, Google Maps | Canal de notificaciones push, utilidades de localización/mapa | UI, Repos, Firebase
+Firebase Backend | Auth, Firestore, Cloud Storage, FCM | Identidad, base de datos, almacenamiento de imágenes, entrega de push | Repositories, FCM service
+
+
 ## List of implemented features (IF)
 
 1. **FS1 – User Registration**
