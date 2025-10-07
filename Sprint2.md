@@ -118,3 +118,7 @@ FCM | NotificationsRepository, MyFirebaseMessagingService | Push messages and to
 ## Repositories:
 - Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
 - Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
+
+## Ethics:
+
+[Ethics Component Video](https://youtu.be/FbSJzvMXzW8)
