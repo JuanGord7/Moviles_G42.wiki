@@ -115,10 +115,10 @@ FCM | NotificationsRepository, MyFirebaseMessagingService | Push messages and to
    - The system saves tags and links them to donation records.
 
 
-## Repositories:
+## Repositories
 - Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
 - Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
 
-## Ethics:
+## Ethics
 
 [Ethics Component Video](https://youtu.be/FbSJzvMXzW8)
