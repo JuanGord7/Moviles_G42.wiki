@@ -16,7 +16,7 @@ This evolution shows continuity: the initial BQs guided our design, and now the 
 | How many donations have been made by all users this month? | Type 2 – User Experience | Provides feedback on community activity and fosters collective impact awareness. | Global KPI counter, trend line, bar chart by week. | FS7 – Track Donation Impact |
 | What is the closest charity to the user’s current location? | Type 2 – User Experience | Improves convenience by suggesting the nearest donation option. | Map with distance markers, nearest point metric. | FS3 – Locate Nearby Donation Point |
 | Do users prefer scheduling a home pickup or delivering donations at physical points? | Type 3 – Features Analysis | Evaluates comparative usefulness of FS10 vs FS3. | % of donations per method, comparative chart. | FS10 – Home pickup + FS3 – Map with filters |
-| At what times of the day are most donations made? | Type 2 – Behavioral Insight | Helps identify the time ranges (morning, afternoon, night) when users are more active, enabling the optimization of notifications, campaigns, and scheduling recommendations. | Bar chart segmented by time range (Morning, Afternoon, Night) | FS7 – Dashboard: Donation Time Analysis |
+| At what times of the day are most donations made? | Type 4 – Behavioral Insight | Helps identify the time ranges (morning, afternoon, night) when users are more active, enabling the optimization of notifications, campaigns, and scheduling recommendations. | Bar chart segmented by time range (Morning, Afternoon, Night) | FS7 – Dashboard: Donation Time Analysis |
 
 
 ##  Analytics pipeline (AP)
