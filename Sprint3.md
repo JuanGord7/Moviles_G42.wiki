@@ -1,4 +1,4 @@
-# Sprint3
+## Eventual connectivity scenarios
 
 ### 🛰️ Scenario 1: Donation Submission While Offline
 
