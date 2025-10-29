@@ -17,3 +17,6 @@
 Type | Question | Justification
 -- | -- | --
 Type 3 – Features analysis | Do users engage more with charity profiles or with seasonal campaigns? | Supports strategic decisions on which feature drives more value for users and should be prioritized.
+
+## Features
+- F1: Seasonal Campaigns feature enhances user engagement and social impact by promoting time-limited donation initiatives that align with real-world needs. It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
