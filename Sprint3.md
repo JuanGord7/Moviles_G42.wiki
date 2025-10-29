@@ -12,3 +12,8 @@
 | **App Behavior (Online Again)** | When connectivity is restored, WorkManager automatically uploads the data to Firebase. A success notification is shown: “Your donation has been successfully synced.” |
 | **Technologies Used** | Room (local cache), WorkManager (background sync), Firebase Firestore (remote database), Toast (UI feedback). |
 | **Benefits** | Ensures no data loss, provides smooth offline experience, and maintains user trust. |
+
+## Business Questions
+Type | Question | Justification
+-- | -- | --
+Type 3 – Features analysis | Do users engage more with charity profiles or with seasonal campaigns? | Supports strategic decisions on which feature drives more value for users and should be prioritized.
