@@ -1,6 +1,6 @@
 ## Eventual connectivity scenarios
 
-### 🛰️ Scenario 1: Donation Submission While Offline
+### Scenario 1: Donation Submission While Offline
 
 | **Aspect** | **Description** |
 |-------------|----------------|
