@@ -13,6 +13,20 @@
 | **Technologies Used** | Room (local cache), WorkManager (background sync), Firebase Firestore (remote database), Toast (UI feedback). |
 | **Benefits** | Ensures no data loss, provides smooth offline experience, and maintains user trust. |
 
+### Scenario 2: 
+
+| **Aspect** | **Description** |
+| -- | -- |
+| **Scenario** | The user schedules a Pick-Up at Home while the device is offline. |
+| **Problem** | Without connectivity the app cannot persist the pickup request to Firestore, risking data loss and a bad UX. |
+| **Strategy** | Use a local queue with Room to store the pickup request (address, date/time, note). Enqueue a WorkManager job constrained to NetworkType.CONNECTED that retries until the request is uploaded to Firestore using a client-generated ID for idempotency. |
+| **User Feedback** | Immediately show “Pickup saved locally. We’ll sync it when you’re online.” and keep the UI responsive. When synced, a local notification confirms: “Your pickup was uploaded.” |
+| **App Behavior (Offline)** | The request is stored in `pending_pickups` table and the UI returns to Home; no network calls are attempted. |
+| **App Behavior (Online Again)** | WorkManager wakes up, pushes queued requests to Firestore, deletes them from Room, and posts a confirmation notification. |
+| **Technologies Used** | Room (local cache), WorkManager (background/resumable sync), Firebase Firestore (remote DB), Toast/Notifications (UI feedback), MVVM + Repository separation. |
+| **Benefits** | Zero data loss, smooth offline experience, battery-friendly retries, and idempotent writes that avoid duplicates. |
+
+
 ## Business Questions
 Type | Question | Justification
 -- | -- | --
