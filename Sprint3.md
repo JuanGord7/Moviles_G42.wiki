@@ -13,7 +13,7 @@
 | **Technologies Used** | Room (local cache), WorkManager (background sync), Firebase Firestore (remote database), Toast (UI feedback). |
 | **Benefits** | Ensures no data loss, provides smooth offline experience, and maintains user trust. |
 
-### Scenario 2: 
+### Scenario 2: Schedule Donation While Offline
 
 | **Aspect** | **Description** |
 | -- | -- |
