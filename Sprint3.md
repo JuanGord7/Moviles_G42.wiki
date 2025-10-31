@@ -26,6 +26,20 @@
 | **Technologies Used** | Room (local cache), WorkManager (background/resumable sync), Firebase Firestore (remote DB), Toast/Notifications (UI feedback), MVVM + Repository separation. |
 | **Benefits** | Zero data loss, smooth offline experience, battery-friendly retries, and idempotent writes that avoid duplicates. |
 
+### Scenario 3: Donation Map While Offline
+
+| **Aspect** | **Description** |
+| -- | -- |
+| **Scenario** | The user opens the donation map to view nearby donation points while the device is offline. |
+| **Problem** | Without connectivity, the app cannot download or refresh the map tiles or fetch updated donation point data from Firestore. |
+| **Strategy** | If the app detects no network and no previously cached data, a blocking message is displayed informing the user that an internet connection is required to load the map for the first time. If donation points have already been saved locally, the app loads them from Room and shows them on the map using the device’s GPS location (which works offline). The app operates in a limited “offline mode” until connectivity is restored. |
+| **User Feedback** | If no cached data exists: show an overlay message “Internet connection required to load the map.” If cached data exists: show a non-blocking toast “You are offline. Showing locally saved donation points.” |
+| **App Behavior (Offline)** | If it’s the first time and no local data: The map view is blocked with an explanation overlay.
+- If local data exists: Donation points are loaded from Room, and the user’s GPS location updates normally. No network calls are made. |
+| **App Behavior (Online Again)** | When connectivity is restored, the app automatically fetches the latest donation points from Firestore, updates the Room cache, and removes the offline message. Map tiles are reloaded normally. |
+| **Technologies Used** | Room (local cache for donation points), Fused Location Provider (GPS updates), ConnectivityManager (network state monitoring), Firebase Firestore (remote DB), Toast/UI overlay (feedback). |
+| **Benefits** | Provides a graceful offline experience for returning users, avoids app crashes or empty maps, ensures data consistency when back online, and maintains access to essential location features even without Internet. |
+
 
 ## Business Questions
 Type | Question | Justification
