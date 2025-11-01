@@ -2,6 +2,8 @@
 
 ### Scenario 1: Donation Submission While Offline
 
+- Kotlin:
+
 | **Aspect** | **Description** |
 |-------------|----------------|
 | **Scenario** | The user fills in the donation form, attaches an image, and submits it while disconnected from the internet. |
@@ -11,6 +13,21 @@
 | **App Behavior (Offline)** | Data is saved locally, and the UI marks the donation as “Pending Sync.” |
 | **App Behavior (Online Again)** | When connectivity is restored, WorkManager automatically uploads the data to Firebase. A success notification is shown: “Your donation has been successfully synced.” |
 | **Technologies Used** | Room (local cache), WorkManager (background sync), Firebase Firestore (remote database), Toast (UI feedback). |
+| **Benefits** | Ensures no data loss, provides smooth offline experience, and maintains user trust. |
+
+- iOS:
+
+- iOS:
+
+| **Aspect** | **Description** |
+|-------------|----------------|
+| **Scenario** | The user fills in the donation form, attaches an image, and submits it while disconnected from the internet. |
+| **Problem** | Without connectivity, the app cannot immediately upload the donation data to Firestore. |
+| **Strategy** | Cache-first with deferred sync: store the donation locally (fields + metadata + local file paths to photos). When the network returns, a background sync posts only the textual data to Firestore; photos remain on disk and are referenced by path. |
+| **User Feedback** | Non-blocking confirmation: “Donation saved locally. It will be uploaded once you’re online.” Badge Pending Sync in the list. |
+| **App Behavior (Offline)** | Record is persisted locally and shown as Pending Sync. |
+| **App Behavior (Online Again)** | A background sync detects connectivity, pushes pending donations to Firestore, and updates the local status to Synced; after max retries → Failed – Retry CTA. |
+| **Technologies Used** | Flutter: Hive/Drift (local queue), path_provider (photo paths), connectivity_plus (signal). iOS: NWPathMonitor (network), BackgroundTasks (BGAppRefreshTask/BGProcessingTask) or DispatchQueue.global for sync, UserNotifications for confirmations. |
 | **Benefits** | Ensures no data loss, provides smooth offline experience, and maintains user trust. |
 
 ### Scenario 2: Schedule Donation While Offline
@@ -44,7 +61,6 @@
 Type | Question | Justification
 -- | -- | --
 Type 3 – Features analysis | Do users engage more with charity profiles or with seasonal campaigns? | Supports strategic decisions on which feature drives more value for users and should be prioritized.
-Type 3 – Features analysis | Which functionalities (filters, stories, impact dashboards, volunteering options) are used the least per week? | Helps decide whether to improve, remove, or redesign underused features.
 
 ## Features
 - F1: Seasonal Campaigns feature enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs. It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
