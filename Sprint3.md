@@ -132,7 +132,7 @@ Type 3 – Features analysis | Which filter is applied more on the map — By Ca
    - Enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs.
    - It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
 
-
+   
 
 
 ## Multi-threading/concurrency strategies
