@@ -94,8 +94,8 @@ Type 3 – Features analysis | Which filter is applied more on the map — By Ca
 ## List of implemented features (IF)
 
 1. **FS1 – User Registration**
-   - Users can register with email and password.
-   - Input is validated, account is created, and a welcome message is displayed.
+- Users can register with email and password.
+- Input is validated, account is created, and a welcome message is displayed.
 
 2. **FS2 – User Login**
 - Users can login with email and password.
@@ -105,9 +105,9 @@ Type 3 – Features analysis | Which filter is applied more on the map — By Ca
 - Interactive map shows the nearest donation locations using GPS.
 - Includes filters by cause, opening hours, and accessibility options.
 
-4. **FS4 – Inactivity Donation Notifications**
-- The system tracks the time since the user’s last donation.
-- When 30 days of inactivity are reached, the app sends a personalized notification to encourage a new donation.
+4. **FS4 – Schedule Donations**
+- Users can schedule the donation of an item with date and hour
+- The app collects the information about the item and the date that is planned to be donated.
 
 5. **FS5 – Quick Donate with Photo**
 - Donors can quickly donate by taking a photo of clothes and adding a description.
