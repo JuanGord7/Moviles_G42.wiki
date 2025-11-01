@@ -98,39 +98,39 @@ Type 3 – Features analysis | Which filter is applied more on the map — By Ca
    - Input is validated, account is created, and a welcome message is displayed.
 
 2. **FS2 – User Login**
-   - Users can login with email and password.
-   - Input is validated and the user can enter to the home page in their own account.
+- Users can login with email and password.
+- Input is validated and the user can enter to the home page in their own account.
 
 3. **FS3 – Locate Nearby Donation Point**
-   - Interactive map shows the nearest donation locations using GPS.
-   - Includes filters by cause, opening hours, and accessibility options.
+- Interactive map shows the nearest donation locations using GPS.
+- Includes filters by cause, opening hours, and accessibility options.
 
 4. **FS4 – Inactivity Donation Notifications**
-   - The system tracks the time since the user’s last donation.
-   - When 30 days of inactivity are reached, the app sends a personalized notification to encourage a new donation.
+- The system tracks the time since the user’s last donation.
+- When 30 days of inactivity are reached, the app sends a personalized notification to encourage a new donation.
 
 5. **FS5 – Quick Donate with Photo**
-   - Donors can quickly donate by taking a photo of clothes and adding a description.
-   - The app uploads the photo, categorizes items, and suggests suitable charities.
+- Donors can quickly donate by taking a photo of clothes and adding a description.
+- The app uploads the photo, categorizes items, and suggests suitable charities.
 
 6. **FS6 – Donation notifications**
-   - The system detects when the user has made any donation.
-   - When the user just made a donation, the app sends a notification showing that the user completed the donation and shows the date of the donation.
+- The system detects when the user has made any donation.
+- When the user just made a donation, the app sends a notification showing that the user completed the donation and shows the date of the donation.
 
 7. **FS7 – Track Donation Impact**
-   - Includes a monthly list of all user donations to highlight recent activity and community impact.
+- Includes a monthly list of all user donations to highlight recent activity and community impact.
 
 8. **FS8 – Last month donations**
-   - The app adds to the home page the donations made by the user in the last month.
+- The app adds to the home page the donations made by the user in the last month.
 
 
 9. **FS9 – Tag Clothes for Donation**
-   - Users can tag their donations with predefined categories (e.g., shirts, jackets).
-   - The system saves tags and links them to donation records.
+- Users can tag their donations with predefined categories (e.g., shirts, jackets).
+- The system saves tags and links them to donation records.
 
 10. **FS10 – Seasonal Campaigns**
-   - Enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs.
-   - It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
+- Enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs.
+- It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
 
    
 
