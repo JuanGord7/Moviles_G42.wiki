@@ -141,3 +141,11 @@ Type 3 – Features analysis | Which functionalities (filters, stories, impact d
 A clear example of this strategy can be seen in our SignIn and SignUp flows. When a user signs in or registers, the app communicates with the database asynchronously using coroutines. This ensures that while user credentials are being verified or stored, the app remains fluid preventing UI freezes and improving the overall user experience. Additionally, error handling and result collection become more intuitive, as coroutines support structured concurrency and clear control flow.
 
 - iOS: In our iOS version of Recyclothes, we implemented a multithreading and concurrency strategy using Flutter’s Isolates and asynchronous programming (Futures / async-await) combined with iOS Grand Central Dispatch (GCD). The main goal was to execute potentially heavy or blocking operations—such as file reads, image compression, and synchronization with Firestore—without freezing the user interface. In Flutter, we used the compute() function to run CPU-intensive tasks like local image compression or donation statistics processing inside an Isolate, which provides an independent memory space and event loop. This ensures that even when background tasks are executing, the UI thread remains fully responsive. On the native iOS side, operations involving file IO or network status monitoring run on background DispatchQueues (e.g., .utility or .background QoS) through GCD, switching back to the main queue only for UI updates. This structured concurrency model keeps energy consumption efficient and maintains fluid animations during background syncs. For example, when the app regains connectivity, pending donations are uploaded in the background using asynchronous Futures and marked as “Synced” once completed, all without blocking interaction. This approach provides clean separation of concerns, predictable error handling, and a smooth user experience across iOS devices.
+
+## Repositories
+- Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
+- Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
+
+## Ethics
+
+[Ethics Component Video](https://youtu.be/NYjUsEiInaM)
