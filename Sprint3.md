@@ -17,8 +17,6 @@
 
 - iOS:
 
-- iOS:
-
 | **Aspect** | **Description** |
 |-------------|----------------|
 | **Scenario** | The user fills in the donation form, attaches an image, and submits it while disconnected from the internet. |
