@@ -88,6 +88,8 @@
 Type | Question | Justification
 -- | -- | --
 Type 3 – Features analysis | Do users engage more with charity profiles or with seasonal campaigns? | Supports strategic decisions on which feature drives more value for users and should be prioritized.
+Type 3 – Features analysis | Do users prefer “Schedule Pick-Up” or “Drop-off Location” after starting a donation? | Helps determine which action users choose more often, guiding UX adjustments and communication strategies for the preferred method.
+Type 3 – Features analysis | Which filter is applied more on the map — By Category or By Distance? | Supports strategic design decisions about which map controls provide the most value and should receive further performance or UX optimization.
 
 ## List of implemented features (IF)
 
