@@ -127,7 +127,9 @@ Type 3 – Features analysis | Do users engage more with charity profiles or wit
    - The system saves tags and links them to donation records.
 
 10. **FS10 – Seasonal Campaigns**
-   - Enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs. It encourages users to       participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
+   - Enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs.
+   - It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
+
 
 
 
