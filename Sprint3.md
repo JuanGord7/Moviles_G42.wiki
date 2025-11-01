@@ -89,8 +89,47 @@ Type | Question | Justification
 -- | -- | --
 Type 3 – Features analysis | Do users engage more with charity profiles or with seasonal campaigns? | Supports strategic decisions on which feature drives more value for users and should be prioritized.
 
-## Features
-- F1: Seasonal Campaigns feature enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs. It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
+## List of implemented features (IF)
+
+1. **FS1 – User Registration**
+   - Users can register with email and password.
+   - Input is validated, account is created, and a welcome message is displayed.
+
+2. **FS2 – User Login**
+   - Users can login with email and password.
+   - Input is validated and the user can enter to the home page in their own account.
+
+3. **FS3 – Locate Nearby Donation Point**
+   - Interactive map shows the nearest donation locations using GPS.
+   - Includes filters by cause, opening hours, and accessibility options.
+
+4. **FS4 – Inactivity Donation Notifications**
+   - The system tracks the time since the user’s last donation.
+   - When 30 days of inactivity are reached, the app sends a personalized notification to encourage a new donation.
+
+5. **FS5 – Quick Donate with Photo**
+   - Donors can quickly donate by taking a photo of clothes and adding a description.
+   - The app uploads the photo, categorizes items, and suggests suitable charities.
+
+6. **FS6 – Donation notifications**
+   - The system detects when the user has made any donation.
+   - When the user just made a donation, the app sends a notification showing that the user completed the donation and shows the date of the donation.
+
+7. **FS7 – Track Donation Impact**
+   - Includes a monthly list of all user donations to highlight recent activity and community impact.
+
+8. **FS8 – Last month donations**
+   - The app adds to the home page the donations made by the user in the last month.
+
+
+9. **FS9 – Tag Clothes for Donation**
+   - Users can tag their donations with predefined categories (e.g., shirts, jackets).
+   - The system saves tags and links them to donation records.
+
+10. **FS10: Seasonal Campaigns**
+   - Enhances user engagement and social impact by promoting time limited donation initiatives that align with real world needs. It encourages users to participate more actively, increases donation frequency during key seasons, and helps organizations raise awareness and resources for specific causes throughout the year.
+
+
 
 ## Multi-threading/concurrency strategies
 - Kotlin: In our app, we implemented a multithreading and concurrency strategy using Kotlin coroutines to handle all database operations. The core idea behind this approach was to execute long running or blocking tasks such as reading or writing data to Firebase without freezing the user interface. We used the launch builder and suspend functions to perform asynchronous database calls safely and efficiently. Each database interaction, such as saving user data or retrieving documents, is executed inside a coroutine scope for example, within viewModelScope.launch. This allows the main thread to remain responsive while the background operations complete independently. We chose coroutines because they provide a lightweight and structured way to handle concurrency compared to traditional threads or callbacks. Coroutines are easier to manage, consume fewer resources, and integrate seamlessly with Jetpack components like ViewModel. This makes them particularly suitable for Android applications that require both responsiveness and scalability.
