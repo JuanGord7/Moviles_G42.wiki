@@ -30,6 +30,8 @@
 
 ### Scenario 2: Schedule Donation While Offline
 
+- Kotlin:
+
 | **Aspect** | **Description** |
 | -- | -- |
 | **Scenario** | The user schedules a Pick-Up at Home while the device is offline. |
@@ -41,7 +43,22 @@
 | **Technologies Used** | Room (local cache), WorkManager (background/resumable sync), Firebase Firestore (remote DB), Toast/Notifications (UI feedback), MVVM + Repository separation. |
 | **Benefits** | Zero data loss, smooth offline experience, battery-friendly retries, and idempotent writes that avoid duplicates. |
 
+- iOS:
+
+| **Aspect** | **Description** |
+|-------------|----------------|
+| **Scenario** | The user schedules a home pick-up (address, date/time, note) while the device is offline. |
+| **Problem** | The request can’t be persisted to Firestore, risking data loss and poor UX. |
+| **Strategy** | Enqueue the request in a local queue with a client-generated ID for idempotency. A background task constrained to connectivity flushes the queue when online, deleting local entries upon successful server write. |
+| **User Feedback** | Immediately show: “Pickup saved locally. We’ll sync it when you’re online.” When synced, deliver a local notification: “Your pickup was uploaded.” |
+| **App Behavior (Offline)** | Insert into a pending_pickups store and return to Home; no network calls. |
+| **App Behavior (Online Again)** | Background task wakes, posts queued requests to Firestore, removes them from local storage, and confirms success. |
+| **Technologies Used** | Flutter: Hive/Drift (queue), repo pattern + retries/backoff. iOS: NWPathMonitor (connectivity trigger), BackgroundTasks. |
+| **Benefits** | Reliable, idempotent writes; battery-friendly retries; seamless UX with transparent confirmations. |
+
 ### Scenario 3: Donation Map While Offline
+
+- Kotlin:
 
 | **Aspect** | **Description** |
 | -- | -- |
@@ -54,6 +71,18 @@
 | **Technologies Used** | Room (local cache for donation points), Fused Location Provider (GPS updates), ConnectivityManager (network state monitoring), Firebase Firestore (remote DB), Toast/UI overlay (feedback). |
 | **Benefits** | Provides a graceful offline experience for returning users, avoids app crashes or empty maps, ensures data consistency when back online, and maintains access to essential location features even without Internet. |
 
+- iOS:
+
+| **Aspect** | **Description** |
+|-------------|----------------|
+| **Scenario** | The user opens the donation map when the internet is slow or unavailable. |
+| **Problem** | The app can’t refresh donation points or map tiles for a first-time user; returning users may see stale data. |
+| **Strategy** | Cache-then-network for donation points. First-time with no cache → show an explanatory overlay; if cache exists → render cached pins instantly and refresh when online. GPS location updates continue offline. |
+| **User Feedback** | If no cache: blocking overlay “Internet required to load the map the first time.” If cache exists: non-blocking banner “Offline: showing locally saved donation points.” |
+| **App Behavior (Offline)** | First time + no cache → block map with explanation. If cache exists → load pins from local storage; continue showing user location from GPS. |
+| **App Behavior (Online Again)** | Fetch latest points, update local cache, refresh the map; tiles load normally. |
+| **Technologies Used** | Flutter: Hive/Drift (points cache), Google Maps iOS SDK plugin, flutter_cache_manager (static icons). iOS: Core Location (GPS), NWPathMonitor (network state). |
+| **Benefits** | Graceful offline maps, avoids empty screens/crashes, consistent data when back online, essential location features even without internet. |
 
 ## Business Questions
 Type | Question | Justification
