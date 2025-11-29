@@ -10,6 +10,15 @@ Overall, the app creates value by simplifying the hiring process, improving work
 
 # Implemented features
 
-| Implemented Feature | Sprint    | Local Storage Strategy(ies) | Multi-threading Strategy(ies)| Caching Strategy(ies) |
-|---------------------|-----------------|---------------------|--------------------------------------------|----------------|
-| Users can request a pickup at their home address. The system validates the input, schedules the request, and processes it asynchronously to ensure a smooth user experience. | Sprint 4  || Worker-thread per request + async I/O processing ||
+| Implemented Feature | Sprint    | Local Storage Strategy(ies) | Multi-threading Strategy(ies)                         | Caching Strategy(ies) |
+|---------------------|-----------|------------------------------|---------------------------------------------------------|------------------------|
+| Users can request a pickup at their home address. The system validates the input, schedules the request, and processes it asynchronously to ensure a smooth user experience. | Sprint 4 | — | Worker-thread per request + async I/O processing | — |
+| Users can register with email and password. Input is validated, the account is created, and a welcome message is displayed. | Sprint 2 | — | — | — |
+| Users can login with email and password. Input is validated and the user can enter the home page in their own account. | Sprint 2 | — | — | — |
+| Interactive map shows the nearest donation locations using GPS. Includes filters by cause, opening hours, and accessibility options. | Sprint 2 | — | — | — |
+| The system tracks the time since the user’s last donation. When 30 days of inactivity are reached, the app sends a personalized notification to encourage a new donation. | Sprint 2 | — | — | — |
+| Donors can quickly donate by taking a photo of clothes and adding a description. The app uploads the photo, categorizes items, and suggests suitable charities. | Sprint 2 | — | — | — |
+| The system detects when the user has made any donation. When the user just made a donation, the app sends a notification showing that the user completed the donation and shows the date of the donation. | Sprint 2 | — | — | — |
+| Includes a monthly list of all user donations to highlight recent activity and community impact. | Sprint 2 | — | — | — |
+| The app adds to the home page the donations made by the user in the last month. | Sprint 2 | — | — | — |
+| Users can tag their donations with predefined categories (e.g., shirts, jackets). The system saves tags and links them to donation records. | Sprint 2 | — | — | — |
