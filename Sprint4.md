@@ -30,13 +30,13 @@ Overall, the app creates value by simplifying the hiring process, improving work
 
 | Business Question                                                                                               | Type                               | Sprint   |
 |------------------------------------------------------------------------------------------------------------------|------------------------------------|----------|
-| How many days have passed since a user’s last donation?                                                         | Type 2 – User Experience           | Sprint 2 |
-| How many donations have been made by all users this month?                                                      | Type 2 – User Experience           | Sprint 2 |
-| What is the closest charity to the user’s current location?                                                     | Type 2 – User Experience           | Sprint 2 |
-| Do users prefer scheduling a home pickup or delivering donations at physical points?                            | Type 3 – Features Analysis         | Sprint 2 |
-| At what times of the day are most donations made?                                                               | Type 4 – Behavioral Insight        | Sprint 2 |
-| Do users engage more with charity profiles or with seasonal campaigns?                                          | Type 3 – Features Analysis         | Sprint 3 |
-| Do users prefer “Schedule Pick-Up” or “Drop-off Location” after starting a donation?                            | Type 3 – Features Analysis         | Sprint 3 |
-| Which filter is applied more on the map — By Category or By Distance?                                           | Type 3 – Features Analysis         | Sprint 3 |
-| Which functionalities (filters, stories, impact dashboards, volunteering options) are used the least per week?  | Type 3 – Features Analysis         | Sprint 3 |
-| What combination of filters (cause/access/schedule) has the highest demand and which donation points are most used by users? | Type 3 – Features Analysis | Sprint 3 |
+| How many days have passed since a user’s last donation?                                                         | Type 2 – User Experience           |  2 |
+| How many donations have been made by all users this month?                                                      | Type 2 – User Experience           |  2 |
+| What is the closest charity to the user’s current location?                                                     | Type 2 – User Experience           |  2 |
+| Do users prefer scheduling a home pickup or delivering donations at physical points?                            | Type 3 – Features Analysis         |  2 |
+| At what times of the day are most donations made?                                                               | Type 4 – Behavioral Insight        |  2 |
+| Do users engage more with charity profiles or with seasonal campaigns?                                          | Type 3 – Features Analysis         |  3 |
+| Do users prefer “Schedule Pick-Up” or “Drop-off Location” after starting a donation?                            | Type 3 – Features Analysis         |  3 |
+| Which filter is applied more on the map — By Category or By Distance?                                           | Type 3 – Features Analysis         |  3 |
+| Which functionalities (filters, stories, impact dashboards, volunteering options) are used the least per week?  | Type 3 – Features Analysis         |  3 |
+| What combination of filters (cause/access/schedule) has the highest demand and which donation points are most used by users? | Type 3 – Features Analysis | 3 |
