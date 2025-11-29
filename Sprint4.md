@@ -4,6 +4,15 @@ Our app creates value by making clothing donation effortless, reliable, and mean
 
 At the same time, the platform generates important operational and behavioral insights that help foundations improve planning, measure demand, and understand how donors interact with their services. These insights support a sustainable revenue model based on analytics, visibility services, and sponsored campaigns; ensuring the app remains free for donors while providing high value to foundations. The data collected is used ethically to enhance reliability, optimize logistics, and deepen impact, positioning the app as a modern digital infrastructure for social good.
 
+# Micro-optimization strategies
+
+## Donation Flow
+
+### With multi-threading
+
+<img width="1818" height="586" alt="image" src="https://github.com/user-attachments/assets/c9c8ba37-3ca5-4930-b898-4cc9dcfb3c08" />
+
+
 ## Implemented features
 
 | Implemented Feature | Sprint | Local Storage Strategy(ies) | Multi-threading Strategy(ies) | Caching Strategy(ies) | Eventual Connectivity Strategy(ies) |
