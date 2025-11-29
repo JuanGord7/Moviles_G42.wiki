@@ -12,4 +12,4 @@ Overall, the app creates value by simplifying the hiring process, improving work
 
 | Implemented Feature | Sprint    | Local Storage Strategy(ies) | Multi-threading Strategy(ies)                         | Caching Strategy(ies) |
 |---------------------|-----------|------------------------------|---------------------------------------------------------|------------------------|
-| Users can request a pickup at their home address. The system validates the input, schedules the request, and processes it asynchronously to ensure a smooth user experience. | Sprint 4  | —                            | Worker-thread per request + async I/O processing | —                      |
+| Users can request a pickup at their home address. The system validates the input, schedules the request, and processes it asynchronously to ensure a smooth user experience. | Sprint 4  || Worker-thread per request + async I/O processing ||
