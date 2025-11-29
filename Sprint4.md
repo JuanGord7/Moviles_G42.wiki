@@ -140,6 +140,9 @@ Before
 After 
 <img width="1498" height="1009" alt="Screenshot 2025-11-29 at 4 53 58 AM" src="https://github.com/user-attachments/assets/41fc1939-9add-4dac-89fd-92a5283abc66" />
 
+The performance analysis images summarize the impact of the implemented micro-optimizations by comparing execution metrics before and after the changes. The first table shows improvements in key CPU threads, particularly a reduction in Main Thread workload (-4.9%) and a significant decrease in Runner Thread time (-20.2%), which indicates a more efficient distribution of tasks across background threads. The rendering analysis highlights minor increases in paint operations, likely due to normal variability or additional visible UI elements, but these do not negatively affect overall responsiveness. The conclusions section demonstrates that, although total execution time remains similar, the internal distribution of work is notably improved, reducing UI blocking and enhancing smoothness. Finally, the summary confirms that multithreading, caching, and eventual connectivity are functioning as intended, with heavy computations shifted off the main thread and faster initial load times due to cache usage.
+
+
 ## Implemented features
 
 | Implemented Feature | Sprint | Local Storage Strategy(ies) | Multi-threading Strategy(ies) | Caching Strategy(ies) | Eventual Connectivity Strategy(ies) |
