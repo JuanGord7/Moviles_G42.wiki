@@ -1,10 +1,10 @@
-# Value Proposition
+## Value Proposition
 
 Our app creates value by making clothing donation effortless, reliable, and meaningful for users while giving charities digital support they rarely have access to. By combining an intuitive experience with strong offline-first behavior, background synchronization, and personalized matchmaking between donors and foundations, the app increases the volume, consistency, and quality of donations reaching vulnerable communities. This not only strengthens the circular economy but also reduces waste and improves access to clothing for those who need it most.
 
 At the same time, the platform generates important operational and behavioral insights that help foundations improve planning, measure demand, and understand how donors interact with their services. These insights support a sustainable revenue model based on analytics, visibility services, and sponsored campaigns—ensuring the app remains free for donors while providing high value to foundations. The data collected is used ethically to enhance reliability, optimize logistics, and deepen impact, positioning the app as a modern digital infrastructure for social good.
 
-# Implemented features
+## Implemented features
 
 | Implemented Feature | Sprint | Local Storage Strategy(ies) | Multi-threading Strategy(ies) | Caching Strategy(ies) | Eventual Connectivity Strategy(ies) |
 |---------------------|--------|------------------------------|-------------------------------|------------------------|--------------------------------------|
@@ -22,7 +22,7 @@ At the same time, the platform generates important operational and behavioral in
 | Users can save draft donations locally before submitting | 4 | Kotlin: Room stores donation drafts offline for full persistence. Flutter: SharedPreferences stores draft donation forms locally until submission. | — | — | — |
 | Favorite charities view: users can mark charities as favorites and access a list with their profiles. | 4 | Kotlin: Room table for offline list. Flutter: SharedPreferences stores favorite IDs for quick access. | Kotlin: Coroutines update favorites asynchronously. Flutter: Futures update favorites state off the UI thread. | Kotlin: Frequently accessed favorite charities cached in Room to speed up loading and reduce repeated Firestore reads. Cache updated lazily when user revisits the charity profile. | Kotlin: Favorite toggles queued offline and synchronized to Firestore when online. Flutter: Local favorites reconciled with backend once connectivity returns. |
 
-# Business Questions
+## Business Questions
 
 | Business Question                                                                                               | Type                               | Sprint |
 |------------------------------------------------------------------------------------------------------------------|------------------------------------|--------|
@@ -42,3 +42,11 @@ At the same time, the platform generates important operational and behavioral in
 | Which charities are favorited the most by users?                                                                | Type 4 – Benefits from Data        | 4      |
 | How often do users retry a pickup request because the address autocomplete suggests the wrong location?         | Type 2 – User Experience           | 4      |
 
+
+## Repositories
+- Android: [https://github.com/jjhc726/kotlin_app.git](https://github.com/jjhc726/kotlin_app.git)
+- Flutter: [https://github.com/k-verah/donation-app.git](https://github.com/k-verah/donation-app.git)
+
+## Ethics
+
+[Ethics Component Video](https://youtu.be/CAujaSMCqJI)
