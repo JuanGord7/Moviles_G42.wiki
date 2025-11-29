@@ -36,7 +36,7 @@ At the same time, the platform generates important operational and behavioral in
 | Which filter is applied more on the map — By Category or By Distance?                                           | Type 3 – Features Analysis         | 3      |
 | Which functionalities (filters, stories, impact dashboards, volunteering options) are used the least per week?  | Type 3 – Features Analysis         | 3      |
 | What combination of filters (cause/access/schedule) has the highest demand and which donation points are most used by users? | Type 3 – Features Analysis | 3 |
-| How fast does the map load when users open the “Pickup at Home” feature?                                        | Type 1 – App’s Telemetry           | 4      |
+| How fast does the map load when users open the “Donation Map” feature?                                        | Type 1 – App’s Telemetry           | 4      |
 | How many pickup requests fail to sync due to offline usage, and how quickly are they eventually synchronized?    | Type 1 – App’s Telemetry           | 4      |
 | How many donation drafts are created but never submitted?                                                       | Type 3 – Features Analysis         | 4      |
 | Which charities are favorited the most by users?                                                                | Type 4 – Benefits from Data        | 4      |
