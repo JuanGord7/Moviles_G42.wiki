@@ -7,3 +7,9 @@ Our implemented features enable the structured collection and organization of wo
 Building on these insights, our proposed revenue model leverages the platform’s ability to connect workers and clients effectively by offering value-added services such as visibility boosts, featured listings, and potential transaction-based fees. This model aligns with the needs identified in our collected data, particularly the gaps in digital presence and job accessibility for non-professional workers.
 
 Overall, the app creates value by simplifying the hiring process, improving worker visibility, and using data-driven insights to guide platform evolution and monetization.
+
+#Implemented features
+
+| Implemented Feature | Sprint    | Local Storage Strategy(ies) | Multi-threading Strategy(ies)                  | Caching Strategy(ies) |
+|---------------------|-----------|------------------------------|------------------------------------------------|------------------------|
+| pickupathome        | Sprint 4  | —                            | Worker-thread per request + async I/O handling | —                      |
