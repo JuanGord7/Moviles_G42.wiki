@@ -1,12 +1,8 @@
 # Value Proposition
 
-The value proposition of our application is centered on empowering non-professional workers to access better job opportunities while helping clients find reliable labor quickly and confidently. This is supported by the features implemented during the sprint, the business questions guiding our decisions, the proposed revenue model, and the data collected so far.
+Our app creates value by making clothing donation effortless, reliable, and meaningful for users while giving charities digital support they rarely have access to. By combining an intuitive experience with strong offline-first behavior, background synchronization, and personalized matchmaking between donors and foundations, the app increases the volume, consistency, and quality of donations reaching vulnerable communities. This not only strengthens the circular economy but also reduces waste and improves access to clothing for those who need it most.
 
-Our implemented features enable the structured collection and organization of worker profiles, ensuring that clients can easily discover talent that matches their needs. These features also allow us to analyze user behavior and preferences, which directly addresses the key business questions that determine how workers and clients interact, what information they value most, and which factors increase trust and hiring likelihood.
-
-Building on these insights, our proposed revenue model leverages the platform’s ability to connect workers and clients effectively by offering value-added services such as visibility boosts, featured listings, and potential transaction-based fees. This model aligns with the needs identified in our collected data, particularly the gaps in digital presence and job accessibility for non-professional workers.
-
-Overall, the app creates value by simplifying the hiring process, improving worker visibility, and using data-driven insights to guide platform evolution and monetization.
+At the same time, the platform generates important operational and behavioral insights that help foundations improve planning, measure demand, and understand how donors interact with their services. These insights support a sustainable revenue model based on analytics, visibility services, and sponsored campaigns—ensuring the app remains free for donors while providing high value to foundations. The data collected is used ethically to enhance reliability, optimize logistics, and deepen impact, positioning the app as a modern digital infrastructure for social good.
 
 # Implemented features
 
