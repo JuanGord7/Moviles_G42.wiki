@@ -10,8 +10,6 @@ Overall, the app creates value by simplifying the hiring process, improving work
 
 # Implemented features
 
-# Implemented Features Table
-
 | Implemented Feature | Sprint | Local Storage Strategy(ies) | Multi-threading Strategy(ies) | Caching Strategy(ies) | Eventual Connectivity Strategy(ies) |
 |---------------------|--------|------------------------------|-------------------------------|------------------------|--------------------------------------|
 | Users can register with email and password. Input is validated, the account is created, and a welcome message is displayed. | 2 | Kotlin: Room DB for offline persistence of user data. Flutter: SharedPreferences for session and state continuity. | Kotlin: Coroutines handle async DB calls. Flutter: Future.wait() for concurrent initialization tasks. | Kotlin: Cached user info via Room. Flutter: SharedPreferences session caching. | Kotlin: Offline-first registration stored in Room and auto-synced via coroutines upon reconnection. Flutter: Local persistence ensures retry after network restore. |
@@ -26,3 +24,5 @@ Overall, the app creates value by simplifying the hiring process, improving work
 | Quick schedule: users can schedule donation pickup with date/hour. | 3 | Kotlin: Room stores pending scheduled donations offline. Flutter: SharedPreferences stores donation form drafts. | Kotlin: Coroutines run async scheduling operations. Flutter: Futures handle async scheduling calls. | Kotlin: Scheduled donations cached in Room. Flutter: Cached draft for continuity. | Kotlin: Pending scheduled donations uploaded once network is restored. Flutter: Local scheduling cached and retried when online. |
 | Seasonal donation campaigns promoting time-limited initiatives. | 3 | Kotlin: Room stores campaign data offline. Flutter: SharedPreferences persist active campaigns. | Kotlin: Coroutines update campaigns async. Flutter: Future.wait() loads campaigns + metadata concurrently. | Kotlin: Campaigns cached in Room. Flutter: Cache-first seasonal data. | Kotlin: Pending campaign updates sync to Firebase once connected. Flutter: Cached campaign data refreshed when online. |
 | Users can request a pickup at their home address. The system validates the input, schedules the request, and processes it asynchronously to ensure a smooth user experience. | 4 | — | Worker-thread per request + async I/O processing | — | — |
+| **New: Users can save draft donations locally before submitting (NOT IMPLEMENTED)** | **4** | **Kotlin: Room stores donation drafts offline for full persistence. Flutter: SharedPreferences stores draft donation forms locally until submission.** | — | — | — |
+
