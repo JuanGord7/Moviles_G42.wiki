@@ -2,7 +2,7 @@
 
 Our app creates value by making clothing donation effortless, reliable, and meaningful for users while giving charities digital support they rarely have access to. By combining an intuitive experience with strong offline-first behavior, background synchronization, and personalized matchmaking between donors and foundations, the app increases the volume, consistency, and quality of donations reaching vulnerable communities. This not only strengthens the circular economy but also reduces waste and improves access to clothing for those who need it most.
 
-At the same time, the platform generates important operational and behavioral insights that help foundations improve planning, measure demand, and understand how donors interact with their services. These insights support a sustainable revenue model based on analytics, visibility services, and sponsored campaigns—ensuring the app remains free for donors while providing high value to foundations. The data collected is used ethically to enhance reliability, optimize logistics, and deepen impact, positioning the app as a modern digital infrastructure for social good.
+At the same time, the platform generates important operational and behavioral insights that help foundations improve planning, measure demand, and understand how donors interact with their services. These insights support a sustainable revenue model based on analytics, visibility services, and sponsored campaigns; ensuring the app remains free for donors while providing high value to foundations. The data collected is used ethically to enhance reliability, optimize logistics, and deepen impact, positioning the app as a modern digital infrastructure for social good.
 
 ## Implemented features
 
