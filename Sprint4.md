@@ -132,6 +132,14 @@ After applying a micro-optimization strategy to our donation flow, we measured p
 
 However, it would be interesting to evaluate this approach in a scenario with higher query volume or increased database latency. In such environments, the benefits of multi-threading become more pronounced, helping prevent bottlenecks and improving throughput when multiple operations are queued or when the server takes longer to respond. Further testing in a heavier or more realistic production-like workload would likely provide clearer insights into its impact.
 
+### Performance Analysis: Before vs After Micro-Optimization Implementation
+
+Before 
+<img width="1502" height="1012" alt="Screenshot 2025-11-29 at 4 48 40 AM" src="https://github.com/user-attachments/assets/ea6b7c33-12d7-4b7c-a16c-176b8a7d53da" />
+
+After 
+<img width="1498" height="1009" alt="Screenshot 2025-11-29 at 4 53 58 AM" src="https://github.com/user-attachments/assets/41fc1939-9add-4dac-89fd-92a5283abc66" />
+
 ## Implemented features
 
 | Implemented Feature | Sprint | Local Storage Strategy(ies) | Multi-threading Strategy(ies) | Caching Strategy(ies) | Eventual Connectivity Strategy(ies) |
