@@ -120,6 +120,9 @@ The optimization successfully reduced CPU workload by simplifying the reactive l
 
 <img width="1818" height="586" alt="image" src="https://github.com/user-attachments/assets/c9c8ba37-3ca5-4930-b898-4cc9dcfb3c08" />
 
+### Without multi-threading
+
+<img width="1822" height="806" alt="image" src="https://github.com/user-attachments/assets/2c48e032-754c-4e73-a0e3-e8592dc894b9" />
 
 ## Implemented features
 
