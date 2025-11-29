@@ -6,6 +6,114 @@ At the same time, the platform generates important operational and behavioral in
 
 # Micro-optimization strategies
 
+## **A. Profiling BEFORE (Inefficient Implementation)**
+
+<img width="975" height="499" alt="image" src="https://github.com/user-attachments/assets/667535e8-3cae-45ab-b489-67f14ac4db20" />
+<img width="975" height="493" alt="image" src="https://github.com/user-attachments/assets/12797081-e13f-4835-90de-3a5ca1c4f860" />
+
+
+Before the optimization, the profiling screenshots show that the CPU usage was consistently elevated during the lifetime of the Map screen. The issue came from an overly complex `LaunchedEffect` that re-ran multiple times per second, triggered by multiple keys (`isMapLoaded`, `markersCreatedCount`, `visiblePoints`, `currentNearestPoint`).
+
+Inside this effect, the app was:
+
+* recalculating the nearest donation point repeatedly
+* running a `while` loop with delays until the marker existed
+* calling `showInfoWindow()` multiple times
+* delaying the composition with unnecessary suspensions
+
+This produced **continuous recompositions**, redundant background work, and noticeable CPU overhead.
+Memory remained mostly stable because the issue was CPU-related, not due to object retention.
+
+---
+
+## **B. Optimization Implementation**
+
+### **BEFORE (Expensive `LaunchedEffect`)**
+
+```kotlin
+LaunchedEffect(isMapLoaded, markersCreatedCount.intValue, visiblePoints, currentnearestPoint?.id) {
+    if (!isMapLoaded) return@LaunchedEffect
+    if (visiblePoints.isEmpty()) return@LaunchedEffect
+    if (markersCreatedCount.intValue < visiblePoints.size) return@LaunchedEffect
+
+    delay(100)
+
+    viewModel.findAndShowClosestPoint()
+
+    val nearest = viewModel.currentnearestPoint.value ?: return@LaunchedEffect
+
+    var attempts = 0
+    val maxAttempts = 10
+    while (!markerStates.containsKey(nearest.id) && attempts < maxAttempts) {
+        delay(50)
+        attempts++
+    }
+
+    markerStates[nearest.id]?.let { ms ->
+        ms.showInfoWindow()
+        viewModel.selectedMarkerState.value = ms
+    }
+}
+```
+
+### **Problems**
+
+* `LaunchedEffect` triggered excessively
+* CPU waste due to repeated nearest-point calculations
+* Busy-wait loop with repeated delay calls
+* Logic tightly coupled to marker creation timing
+* Multiple conditions firing recompositions
+
+---
+
+### **AFTER (Optimized & Minimal `LaunchedEffect`)**
+
+```kotlin
+LaunchedEffect(userLocation, visiblePoints, isMapLoaded) {
+    viewModel.findAndShowClosestPoint()
+
+    markerStates[currentnearestPoint?.id]?.let { ms ->
+        ms.showInfoWindow()
+    }
+}
+```
+
+### **Techniques Used**
+
+* **Removed unnecessary recompositions** by reducing the key set
+* **Eliminated polling loops** (`while` + delays)
+* **Reduced logic inside the effect** → faster and cleaner execution
+* **Removed dependency on marker creation timing**
+* **Kept the effect only tied to meaningful state changes**
+
+This reduces CPU work significantly and stabilizes UI thread activity.
+
+---
+
+## **C. Profiling AFTER**
+<img width="975" height="506" alt="image" src="https://github.com/user-attachments/assets/0ad540aa-9229-4b8a-beaa-617a69b555e6" />
+<img width="975" height="473" alt="image" src="https://github.com/user-attachments/assets/12e7aa3e-6c26-4b73-9e33-28a9f62563d4" />
+
+
+In the “After” profiling screenshots:
+
+### **CPU**
+
+* CPU usage shows a **clear reduction**, especially during map movement and location updates.
+* The app no longer performs constant recalculations or delayed loops.
+* UI thread is more idle → smoother panning and faster interactions.
+
+### **Memory**
+
+* Memory remains almost unchanged, which is expected.
+  The optimization targeted **recompositions and CPU load**, not memory leaks.
+
+### **Conclusion**
+
+The optimization successfully reduced CPU workload by simplifying the reactive logic and removing redundant work inside the `LaunchedEffect`. The map screen now triggers only necessary recompositions, leading to better responsiveness and more predictable performance.
+
+---
+
 ## Donation Flow
 
 ### With multi-threading
