@@ -8,7 +8,7 @@ Building on these insights, our proposed revenue model leverages the platform’
 
 Overall, the app creates value by simplifying the hiring process, improving worker visibility, and using data-driven insights to guide platform evolution and monetization.
 
-#Implemented features
+# Implemented features
 
 | Implemented Feature | Sprint    | Local Storage Strategy(ies) | Multi-threading Strategy(ies)| Caching Strategy(ies) |
 |---------------------|-----------------|---------------------|--------------------------------------------|----------------|
