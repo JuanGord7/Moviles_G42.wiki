@@ -124,7 +124,13 @@ The optimization successfully reduced CPU workload by simplifying the reactive l
 
 <img width="1818" height="586" alt="image" src="https://github.com/user-attachments/assets/c9c8ba37-3ca5-4930-b898-4cc9dcfb3c08" />
 
+### Use of Multi-Threading When Communicating With a Remote Database
 
+When interacting with a remote database, multi-threading is often introduced to prevent blocking the main execution flow. Database operations—especially network-dependent ones—can experience variable latency due to factors such as connection overhead, server load, or data volume. Offloading these operations to background threads helps maintain a responsive application by ensuring that the main thread is not forced to wait while remote calls complete.
+
+After applying a micro-optimization strategy to our donation flow, we measured performance with and without multi-threading. In our current environment, the difference in memory usage and response time is minimal. This is likely because the number of database operations is still relatively low, and the remote service responds quickly under normal load. As a result, the influence of threading on overall performance is not yet significant.
+
+However, it would be interesting to evaluate this approach in a scenario with higher query volume or increased database latency. In such environments, the benefits of multi-threading become more pronounced, helping prevent bottlenecks and improving throughput when multiple operations are queued or when the server takes longer to respond. Further testing in a heavier or more realistic production-like workload would likely provide clearer insights into its impact.
 
 ## Implemented features
 
