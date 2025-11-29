@@ -26,3 +26,17 @@ Overall, the app creates value by simplifying the hiring process, improving work
 | Users can request a pickup at their home address. The system validates the input, schedules the request, and processes it asynchronously to ensure a smooth user experience. | 4 | Kotlin: Room stores pickup requests offline using a PendingPickupRequest entity. Requests are saved locally even without internet, ensuring persistence and allowing the user to safely continue the flow. |Kotlin: Coroutines (Dispatchers.IO) handle all Firestore operations, Room writes, and background validation asynchronously. A WorkManager worker runs in the background to sync pending pickup requests without blocking the UI. | Kotlin: Foundations are cached locally in Room to avoid repeated Firestore queries. The pickup form loads the cached foundation list instantly and refreshes it asynchronously when connectivity is available. | Kotlin: Pickup requests are stored offline in Room when no connection is available. WorkManager periodically checks for connectivity and automatically syncs unsent pickup requests to Firestore once the device is online.|
 | Users can save draft donations locally before submitting  | 4 | Kotlin: Room stores donation drafts offline for full persistence. Flutter: SharedPreferences stores draft donation forms locally until submission. | — | — | — |
 
+# Business Questions
+
+| Business Question                                                                                               | Type                               | Sprint   |
+|------------------------------------------------------------------------------------------------------------------|------------------------------------|----------|
+| How many days have passed since a user’s last donation?                                                         | Type 2 – User Experience           | Sprint 2 |
+| How many donations have been made by all users this month?                                                      | Type 2 – User Experience           | Sprint 2 |
+| What is the closest charity to the user’s current location?                                                     | Type 2 – User Experience           | Sprint 2 |
+| Do users prefer scheduling a home pickup or delivering donations at physical points?                            | Type 3 – Features Analysis         | Sprint 2 |
+| At what times of the day are most donations made?                                                               | Type 4 – Behavioral Insight        | Sprint 2 |
+| Do users engage more with charity profiles or with seasonal campaigns?                                          | Type 3 – Features Analysis         | Sprint 3 |
+| Do users prefer “Schedule Pick-Up” or “Drop-off Location” after starting a donation?                            | Type 3 – Features Analysis         | Sprint 3 |
+| Which filter is applied more on the map — By Category or By Distance?                                           | Type 3 – Features Analysis         | Sprint 3 |
+| Which functionalities (filters, stories, impact dashboards, volunteering options) are used the least per week?  | Type 3 – Features Analysis         | Sprint 3 |
+| What combination of filters (cause/access/schedule) has the highest demand and which donation points are most used by users? | Type 3 – Features Analysis | Sprint 3 |
