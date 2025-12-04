@@ -178,6 +178,7 @@ The performance analysis images summarize the impact of the implemented micro-op
 | How fast does the map load when users open the “Donation Map” feature?                                        | Type 1 – App’s Telemetry           | 4      |
 | How many pickup requests fail to sync due to offline usage, and how quickly are they eventually synchronized?    | Type 1 – App’s Telemetry           | 4      |
 | How many donation drafts are created but never submitted?                                                       | Type 3 – Features Analysis         | 4      |
+| What are the most common time slots in which users schedule pick-ups or reserved donations? | Type 3 – Features Analysis         | 4      |
 | Which charities are favorited the most by users?                                                                | Type 4 – Benefits from Data        | 4      |
 | How often do users retry a pickup request because the address autocomplete suggests the wrong location?         | Type 2 – User Experience           | 4      |
 
